@@ -82,62 +82,6 @@
   "Kong": [],
   "LinkedIn alerts": [
    {
-    "employer": "JPMorganChase",
-    "id": "4489924991",
-    "location": "Bengaluru",
-    "title": "Infrastructure Engineer III-  Storage & Automation",
-    "url": "https://www.linkedin.com/jobs/view/4489924991/"
-   },
-   {
-    "employer": "McAfee",
-    "id": "4482614319",
-    "location": "Bengaluru",
-    "title": "Site Reliability Engineer (SRE)",
-    "url": "https://www.linkedin.com/jobs/view/4482614319/"
-   },
-   {
-    "employer": "Cloudwick",
-    "id": "4491018058",
-    "location": "Bengaluru",
-    "title": "DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4491018058/"
-   },
-   {
-    "employer": "Euphoric Thought Technologies Pvt. Ltd.",
-    "id": "4489323710",
-    "location": "Bengaluru",
-    "title": "DevOps Engineer - 4-5 Years - Immediate Joiners",
-    "url": "https://www.linkedin.com/jobs/view/4489323710/"
-   },
-   {
-    "employer": "Westernacher Consulting",
-    "id": "4486866928",
-    "location": "Bengaluru East",
-    "title": "Cloud Operations Consultant",
-    "url": "https://www.linkedin.com/jobs/view/4486866928/"
-   },
-   {
-    "employer": "P99SOFT",
-    "id": "4489565747",
-    "location": "Hyderabad",
-    "title": "Site Reliability Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4489565747/"
-   },
-   {
-    "employer": "Accenture in India",
-    "id": "4490746491",
-    "location": "Bengaluru",
-    "title": "Cloud Platform Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4490746491/"
-   },
-   {
-    "employer": "Neuphonic",
-    "id": "4490751336",
-    "location": "India",
-    "title": "Infrastructure / Platform Engineer (India)",
-    "url": "https://www.linkedin.com/jobs/view/4490751336/"
-   },
-   {
     "employer": "Fiserv",
     "id": "4488678738",
     "location": "Pune City",
@@ -794,6 +738,62 @@
     "location": "Bengaluru",
     "title": "Platform Engineer",
     "url": "https://www.linkedin.com/jobs/view/4469735592/"
+   },
+   {
+    "employer": "JPMorganChase",
+    "id": "4495883875",
+    "location": "Bengaluru",
+    "title": "Infrastructure Engineer II -Kubernetes, Kafka and Python",
+    "url": "https://www.linkedin.com/jobs/view/4495883875/"
+   },
+   {
+    "employer": "Citi",
+    "id": "4486905772",
+    "location": "Pune Division",
+    "title": "Production Support Engineer - Cloud, Kubernetes",
+    "url": "https://www.linkedin.com/jobs/view/4486905772/"
+   },
+   {
+    "employer": "Apple",
+    "id": "4495322169",
+    "location": "Bengaluru",
+    "title": "Site Reliability Engineer - Data Platforms, Apple Services Engineering",
+    "url": "https://www.linkedin.com/jobs/view/4495322169/"
+   },
+   {
+    "employer": "CoffeeBeans",
+    "id": "4495895489",
+    "location": "Mumbai",
+    "title": "CoffeeBeans - Site Reliability Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4495895489/"
+   },
+   {
+    "employer": "Tecsys Inc.",
+    "id": "4495097367",
+    "location": "Bengaluru",
+    "title": "Site Reliability Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4495097367/"
+   },
+   {
+    "employer": "IBM",
+    "id": "4493883503",
+    "location": "Pune Division",
+    "title": "Application Consultant-Site Reliability",
+    "url": "https://www.linkedin.com/jobs/view/4493883503/"
+   },
+   {
+    "employer": "TE Connectivity",
+    "id": "4495597879",
+    "location": "Bengaluru East",
+    "title": "DEVOPS ENGINEER I",
+    "url": "https://www.linkedin.com/jobs/view/4495597879/"
+   },
+   {
+    "employer": "Opella",
+    "id": "4495896194",
+    "location": "Hyderabad",
+    "title": "DevOps Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4495896194/"
    }
   ],
   "Mastercard": [],
@@ -1894,6 +1894,7 @@
    "4486772437": "2026-11-07T12:52:47+00:00",
    "4486834467": "2026-11-04T06:06:26+00:00",
    "4486866928": "2026-11-15T09:15:01+00:00",
+   "4486905772": "2026-11-29T13:15:39+00:00",
    "4486908716": "2026-11-07T05:52:28+00:00",
    "4486953466": "2026-11-07T05:52:28+00:00",
    "4486958437": "2026-11-07T12:52:47+00:00",
@@ -2012,6 +2013,7 @@
    "4493762225": "2026-11-24T14:46:33+00:00",
    "4493878630": "2026-11-28T12:54:11+00:00",
    "4493881268": "2026-11-28T12:54:11+00:00",
+   "4493883503": "2026-11-29T13:15:39+00:00",
    "4493933828": "2026-11-25T11:11:35+00:00",
    "4493994701": "2026-11-25T11:11:35+00:00",
    "4494109459": "2026-11-25T11:11:35+00:00",
@@ -2023,9 +2025,15 @@
    "4494648995": "2026-11-27T08:16:03+00:00",
    "4494900875": "2026-11-27T08:16:03+00:00",
    "4495009475": "2026-11-27T08:16:03+00:00",
+   "4495097367": "2026-11-29T13:15:39+00:00",
    "4495289005": "2026-11-27T08:16:03+00:00",
+   "4495322169": "2026-11-29T13:15:39+00:00",
    "4495535034": "2026-11-28T12:54:11+00:00",
-   "4495587397": "2026-11-28T12:54:11+00:00"
+   "4495587397": "2026-11-28T12:54:11+00:00",
+   "4495597879": "2026-11-29T13:15:39+00:00",
+   "4495883875": "2026-11-29T13:15:39+00:00",
+   "4495895489": "2026-11-29T13:15:39+00:00",
+   "4495896194": "2026-11-29T13:15:39+00:00"
   },
   "Mastercard": {
    "/job/Pune-India/Platform-Engineer-II_R-288632": "2026-09-28T13:45:49+00:00",
