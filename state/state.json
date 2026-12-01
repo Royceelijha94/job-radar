@@ -83,27 +83,6 @@
   "Kong": [],
   "LinkedIn alerts": [
    {
-    "employer": "Retail Insights",
-    "id": "4489893866",
-    "location": "Bengaluru",
-    "title": "DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4489893866/"
-   },
-   {
-    "employer": "Kaufman Rossin",
-    "id": "4456372263",
-    "location": "Bengaluru",
-    "title": "DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4456372263/"
-   },
-   {
-    "employer": "LSEG",
-    "id": "4454259734",
-    "location": "Bengaluru",
-    "title": "Site Reliability Engineer / DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4454259734/"
-   },
-   {
     "employer": "Remotohire",
     "id": "4489721367",
     "location": "India",
@@ -788,6 +767,62 @@
     "location": "Bengaluru",
     "title": "Site Reliability Engineer - Big Data (4 to 12 Years)",
     "url": "https://www.linkedin.com/jobs/view/4461134097/"
+   },
+   {
+    "employer": "Barclays",
+    "id": "4493844234",
+    "location": "Pune Division",
+    "title": "Cloud & DevOps Infrastructure Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4493844234/"
+   },
+   {
+    "employer": "HCLTech",
+    "id": "4493839670",
+    "location": "Bengaluru",
+    "title": "Site Reliability Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4493839670/"
+   },
+   {
+    "employer": "H&M",
+    "id": "4496340021",
+    "location": "Bengaluru",
+    "title": "Site Reliability Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4496340021/"
+   },
+   {
+    "employer": "Disney Experiences",
+    "id": "4496327020",
+    "location": "Bengaluru East",
+    "title": "Site Reliability Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4496327020/"
+   },
+   {
+    "employer": "NiCE",
+    "id": "4494531159",
+    "location": "Pune City",
+    "title": "Specialist Cloud Site Reliability Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4494531159/"
+   },
+   {
+    "employer": "Aviato Consulting",
+    "id": "4494298830",
+    "location": "India",
+    "title": "Site Reliability Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4494298830/"
+   },
+   {
+    "employer": "NiCE",
+    "id": "4494520594",
+    "location": "Pune City",
+    "title": "Cloud Site Reliability Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4494520594/"
+   },
+   {
+    "employer": "Valley Medical Center & Clinics",
+    "id": "4496320993",
+    "location": "Bangalore Urban",
+    "title": "Site Reliability Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4496320993/"
    }
   ],
   "Mastercard": [],
@@ -886,7 +921,7 @@
    "token": "atlan"
   },
   "Autodesk": {
-   "miss": "2026-11-27T19:26:12+00:00"
+   "miss": "2026-12-01T06:44:50+00:00"
   },
   "BharatPe": {
    "miss": "2026-11-28T21:41:37+00:00"
@@ -1010,7 +1045,7 @@
    "miss": "2026-11-28T21:41:37+00:00"
   },
   "Intel": {
-   "miss": "2026-11-27T19:26:12+00:00"
+   "miss": "2026-12-01T06:44:50+00:00"
   },
   "JFrog": {
    "ats": "greenhouse",
@@ -1039,10 +1074,10 @@
    "miss": "2026-11-28T21:41:37+00:00"
   },
   "Mastercard": {
-   "miss": "2026-11-27T19:26:12+00:00"
+   "miss": "2026-12-01T06:44:50+00:00"
   },
   "Micron": {
-   "miss": "2026-11-27T19:26:12+00:00"
+   "miss": "2026-12-01T06:44:50+00:00"
   },
   "Mindtickle": {
    "ats": "lever",
@@ -1195,7 +1230,7 @@
    "miss": "2026-11-28T21:41:37+00:00"
   },
   "Workday": {
-   "miss": "2026-11-27T19:26:12+00:00"
+   "miss": "2026-12-01T06:44:50+00:00"
   },
   "Yellow.ai": {
    "miss": "2026-11-28T21:41:37+00:00"
@@ -1994,6 +2029,8 @@
    "4493716283": "2026-11-24T14:46:33+00:00",
    "4493759297": "2026-11-24T14:46:33+00:00",
    "4493762225": "2026-11-24T14:46:33+00:00",
+   "4493839670": "2026-12-01T06:44:50+00:00",
+   "4493844234": "2026-12-01T06:44:50+00:00",
    "4493878630": "2026-11-28T12:54:11+00:00",
    "4493881268": "2026-11-28T12:54:11+00:00",
    "4493883503": "2026-11-29T13:15:39+00:00",
@@ -2001,9 +2038,12 @@
    "4493994701": "2026-11-25T11:11:35+00:00",
    "4494109459": "2026-11-25T11:11:35+00:00",
    "4494135183": "2026-11-26T13:52:57+00:00",
+   "4494298830": "2026-12-01T06:44:50+00:00",
    "4494478661": "2026-11-26T13:52:57+00:00",
    "4494480827": "2026-11-26T13:52:57+00:00",
    "4494486370": "2026-11-26T13:52:57+00:00",
+   "4494520594": "2026-12-01T06:44:50+00:00",
+   "4494531159": "2026-12-01T06:44:50+00:00",
    "4494603834": "2026-11-26T13:52:57+00:00",
    "4494648995": "2026-11-27T08:16:03+00:00",
    "4494900875": "2026-11-27T08:16:03+00:00",
@@ -2017,7 +2057,10 @@
    "4495605548": "2026-11-30T15:15:22+00:00",
    "4495883875": "2026-11-29T13:15:39+00:00",
    "4495895489": "2026-11-29T13:15:39+00:00",
-   "4495896194": "2026-11-29T13:15:39+00:00"
+   "4495896194": "2026-11-29T13:15:39+00:00",
+   "4496320993": "2026-12-01T06:44:50+00:00",
+   "4496327020": "2026-12-01T06:44:50+00:00",
+   "4496340021": "2026-12-01T06:44:50+00:00"
   },
   "Mastercard": {
    "/job/Pune-India/Platform-Engineer-II_R-288632": "2026-09-28T13:45:49+00:00",
