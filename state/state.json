@@ -14,6 +14,12 @@
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163412486"
    },
    {
+    "id": "744000164718928",
+    "location": "pune, India",
+    "title": "SO_Cloud_Devops_Engineer_SME_2026",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164718928"
+   },
+   {
     "id": "744000160793069",
     "location": "bengaluru, India",
     "title": "DevOps/MLOps Specialist",
@@ -82,62 +88,6 @@
   "JFrog": [],
   "Kong": [],
   "LinkedIn alerts": [
-   {
-    "employer": "Remotohire",
-    "id": "4489721367",
-    "location": "India",
-    "title": "Cloud DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4489721367/"
-   },
-   {
-    "employer": "Invi Grid Inc.",
-    "id": "4490272369",
-    "location": "India",
-    "title": "DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4490272369/"
-   },
-   {
-    "employer": "Global Payments Inc.",
-    "id": "4491501577",
-    "location": "Pune/Pimpri-Chinchwad Area",
-    "title": "DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4491501577/"
-   },
-   {
-    "employer": "Black Duck",
-    "id": "4490288109",
-    "location": "Bengaluru",
-    "title": "ProdOps Engineer 4 (DevOps/SRE Engineer)",
-    "url": "https://www.linkedin.com/jobs/view/4490288109/"
-   },
-   {
-    "employer": "KONE",
-    "id": "4491513150",
-    "location": "Pune/Pimpri-Chinchwad Area",
-    "title": "DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4491513150/"
-   },
-   {
-    "employer": "Fidelity Investments",
-    "id": "4491500606",
-    "location": "Bengaluru East",
-    "title": "Cloud Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4491500606/"
-   },
-   {
-    "employer": "Retail Insights",
-    "id": "4490293222",
-    "location": "Bengaluru",
-    "title": "DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4490293222/"
-   },
-   {
-    "employer": "Levi Strauss & Co.",
-    "id": "4490296052",
-    "location": "Bengaluru",
-    "title": "Engineer II, Systems Reliability Engineering",
-    "url": "https://www.linkedin.com/jobs/view/4490296052/"
-   },
    {
     "employer": "JPMorganChase",
     "id": "4489790952",
@@ -823,10 +773,38 @@
     "location": "Bangalore Urban",
     "title": "Site Reliability Engineer",
     "url": "https://www.linkedin.com/jobs/view/4496320993/"
+   },
+   {
+    "employer": "Brillio",
+    "id": "4495933043",
+    "location": "Bengaluru",
+    "title": "AWS SRE Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4495933043/"
+   },
+   {
+    "employer": "Gilead Sciences",
+    "id": "4495695750",
+    "location": "Bengaluru",
+    "title": "Cloud Engineer-Dev Secops",
+    "url": "https://www.linkedin.com/jobs/view/4495695750/"
+   },
+   {
+    "employer": "PhonePe",
+    "id": "4494504847",
+    "location": "Bengaluru",
+    "title": "Site Reliability Engineer (4 to 8 Years) - Azure",
+    "url": "https://www.linkedin.com/jobs/view/4494504847/"
    }
   ],
   "Mastercard": [],
-  "Meesho": [],
+  "Meesho": [
+   {
+    "id": "60e0d986-abe8-42ee-b172-0d9aecb307b7",
+    "location": "Bangalore, Karnataka",
+    "title": "Software Development Engineer III DevOps",
+    "url": "https://jobs.lever.co/meesho/60e0d986-abe8-42ee-b172-0d9aecb307b7"
+   }
+  ],
   "Micron": [],
   "Mindtickle": [],
   "MongoDB": [
@@ -894,23 +872,23 @@
  },
  "resolved": {
   "AMD": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Acko": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Aerospike": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Airbyte": {
    "ats": "ashby",
    "token": "airbyte"
   },
   "Akamai": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Angel One": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Astronomer": {
    "ats": "ashby",
@@ -924,7 +902,7 @@
    "miss": "2026-12-01T06:44:50+00:00"
   },
   "BharatPe": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Bosch": {
    "ats": "smartrecruiters",
@@ -935,10 +913,10 @@
    "token": "bybit"
   },
   "Cashfree Payments": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Chargebee": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "CircleCI": {
    "ats": "greenhouse",
@@ -953,36 +931,36 @@
    "token": "cloudflare"
   },
   "Cohesity": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "CoinDCX": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "CoinSwitch": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Coinbase": {
    "ats": "greenhouse",
    "token": "coinbase"
   },
   "Couchbase": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "CrowdStrike": {
    "miss": "2026-11-30T15:15:22+00:00"
   },
   "Darwinbox": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Datadog": {
    "ats": "greenhouse",
    "token": "datadog"
   },
   "Delhivery": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Dell Technologies": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "DigitalOcean": {
    "ats": "greenhouse",
@@ -993,14 +971,14 @@
    "token": "docker"
   },
   "Dream11": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Druva": {
    "ats": "greenhouse",
    "token": "druva"
   },
   "Dubizzle Group": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Fi Money": {
    "ats": "lever",
@@ -1011,10 +989,10 @@
    "token": "fivetran"
   },
   "G42": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Games24x7": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Glance": {
    "ats": "greenhouse",
@@ -1025,24 +1003,24 @@
    "token": "gleanwork"
   },
   "Gupshup": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Hasura": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Hevo Data": {
    "ats": "lever",
    "token": "hevodata"
   },
   "Icertis": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "InMobi": {
    "ats": "greenhouse",
    "token": "inmobi"
   },
   "Innovaccer": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Intel": {
    "miss": "2026-12-01T06:44:50+00:00"
@@ -1052,26 +1030,26 @@
    "token": "jfrog"
   },
   "Jupiter Money": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Juspay": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Kitopi": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Kong": {
    "ats": "ashby",
    "token": "kong"
   },
   "LeadSquared": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Lenskart": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "MakeMyTrip": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Mastercard": {
    "miss": "2026-12-01T06:44:50+00:00"
@@ -1088,27 +1066,27 @@
    "token": "mongodb"
   },
   "Myntra": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Navi": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "New Relic": {
    "ats": "greenhouse",
    "token": "newrelic"
   },
   "Nykaa": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Observe.AI": {
    "ats": "greenhouse",
    "token": "observeai"
   },
   "Ola": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "PB Fintech (Policybazaar)": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "PagerDuty": {
    "ats": "greenhouse",
@@ -1123,40 +1101,40 @@
    "token": "percona"
   },
   "Physics Wallah": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Pine Labs": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Property Finder": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Pure Storage": {
    "ats": "greenhouse",
    "token": "purestorage"
   },
   "Qualcomm": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Rapido": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Redis": {
    "ats": "ashby",
    "token": "redis"
   },
   "Rippling": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "SUSE": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Samsara": {
    "ats": "greenhouse",
    "token": "samsara"
   },
   "ShareChat": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Snowflake": {
    "ats": "ashby",
@@ -1167,10 +1145,10 @@
    "token": "snyk"
   },
   "Sourcegraph": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Sprinto": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Stripe": {
    "ats": "greenhouse",
@@ -1189,7 +1167,7 @@
    "token": "sysdig"
   },
   "Tabby": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Tailscale": {
    "ats": "greenhouse",
@@ -1204,59 +1182,59 @@
    "token": "tekion"
   },
   "Tesco": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Thoughtworks": {
    "ats": "ashby",
    "token": "thoughtworks"
   },
   "Udaan": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Uniphore": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Upstox": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Urban Company": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Vercel": {
    "ats": "greenhouse",
    "token": "vercel"
   },
   "Whatfix": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Workday": {
    "miss": "2026-12-01T06:44:50+00:00"
   },
   "Yellow.ai": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Yugabyte": {
    "ats": "greenhouse",
    "token": "yugabyte"
   },
   "Zendesk": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Zepto": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "Zeta": {
    "ats": "lever",
    "token": "zeta"
   },
   "Zetwerk": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "slice": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   },
   "upGrad": {
-   "miss": "2026-11-28T21:41:37+00:00"
+   "miss": "2026-12-02T05:42:42+00:00"
   }
  },
  "seeded": [
@@ -1380,7 +1358,8 @@
    "744000160793069": "2026-11-10T12:32:05+00:00",
    "744000161475293": "2026-11-13T17:40:23+00:00",
    "744000162064084": "2026-11-17T13:13:47+00:00",
-   "744000163412486": "2026-11-24T14:46:33+00:00"
+   "744000163412486": "2026-11-24T14:46:33+00:00",
+   "744000164718928": "2026-12-02T05:42:42+00:00"
   },
   "Bybit": {},
   "CRED": {},
@@ -2042,6 +2021,7 @@
    "4494478661": "2026-11-26T13:52:57+00:00",
    "4494480827": "2026-11-26T13:52:57+00:00",
    "4494486370": "2026-11-26T13:52:57+00:00",
+   "4494504847": "2026-12-02T05:42:42+00:00",
    "4494520594": "2026-12-01T06:44:50+00:00",
    "4494531159": "2026-12-01T06:44:50+00:00",
    "4494603834": "2026-11-26T13:52:57+00:00",
@@ -2055,9 +2035,11 @@
    "4495587397": "2026-11-28T12:54:11+00:00",
    "4495597879": "2026-11-29T13:15:39+00:00",
    "4495605548": "2026-11-30T15:15:22+00:00",
+   "4495695750": "2026-12-02T05:42:42+00:00",
    "4495883875": "2026-11-29T13:15:39+00:00",
    "4495895489": "2026-11-29T13:15:39+00:00",
    "4495896194": "2026-11-29T13:15:39+00:00",
+   "4495933043": "2026-12-02T05:42:42+00:00",
    "4496320993": "2026-12-01T06:44:50+00:00",
    "4496327020": "2026-12-01T06:44:50+00:00",
    "4496340021": "2026-12-01T06:44:50+00:00"
@@ -2069,7 +2051,9 @@
    "/job/Pune-India/Tech-Hub---Technology-Lead_R-288835-1": "2026-10-21T07:31:00+00:00",
    "/job/Pune-India/Vice-President--Site-Reliability-Engineer_R-293568": "2026-10-26T04:38:09+00:00"
   },
-  "Meesho": {},
+  "Meesho": {
+   "60e0d986-abe8-42ee-b172-0d9aecb307b7": "2026-12-02T05:42:42+00:00"
+  },
   "Micron": {
    "/job/Sanand---303A---ATSSDMOD-India/Global-Quality-Product-Quality-and-Reliability-Engineer_JR106972": "2026-10-19T13:00:35+00:00"
   },
