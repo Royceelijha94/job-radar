@@ -14,12 +14,6 @@
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163412486"
    },
    {
-    "id": "744000164718928",
-    "location": "pune, India",
-    "title": "SO_Cloud_Devops_Engineer_SME_2026",
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164718928"
-   },
-   {
     "id": "744000160793069",
     "location": "bengaluru, India",
     "title": "DevOps/MLOps Specialist",
@@ -88,97 +82,6 @@
   "JFrog": [],
   "Kong": [],
   "LinkedIn alerts": [
-   {
-    "employer": "JPMorganChase",
-    "id": "4489790952",
-    "location": "Bengaluru",
-    "title": "Software Engineer III-DevOps",
-    "url": "https://www.linkedin.com/jobs/view/4489790952/"
-   },
-   {
-    "employer": "JPMorganChase",
-    "id": "4489792845",
-    "location": "Bengaluru",
-    "title": "SRE III- Network",
-    "url": "https://www.linkedin.com/jobs/view/4489792845/"
-   },
-   {
-    "employer": "JPMorganChase",
-    "id": "4490180980",
-    "location": "Mumbai",
-    "title": "Software Engineer III-DevOps",
-    "url": "https://www.linkedin.com/jobs/view/4490180980/"
-   },
-   {
-    "employer": "Jobgether",
-    "id": "4490170784",
-    "location": "India",
-    "title": "Site Reliability Engineer (SRE)",
-    "url": "https://www.linkedin.com/jobs/view/4490170784/"
-   },
-   {
-    "employer": "Software Engineer III",
-    "id": "4481444642",
-    "location": "Walmart Global Tech India",
-    "title": "<strong class=\"font-bold\" style=\"font-weight: 600;\">\"Site Reliability\" OR SRE OR DevOps OR \"Platform Engineer\"</strong>",
-    "url": "https://www.linkedin.com/jobs/view/4481444642/"
-   },
-   {
-    "employer": "Hewlett Packard Enterprise",
-    "id": "4490619082",
-    "location": "Bengaluru",
-    "title": "DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4490619082/"
-   },
-   {
-    "employer": "BT Group",
-    "id": "4491144335",
-    "location": "Bengaluru South",
-    "title": "Site Reliability Engineering Specialist",
-    "url": "https://www.linkedin.com/jobs/view/4491144335/"
-   },
-   {
-    "employer": "Booking Holdings (NASDAQ: BKNG)",
-    "id": "4490191891",
-    "location": "Bengaluru",
-    "title": "Site Reliability Engineering - IC - E",
-    "url": "https://www.linkedin.com/jobs/view/4490191891/"
-   },
-   {
-    "employer": "CGI",
-    "id": "4489789672",
-    "location": "Bengaluru",
-    "title": "DevOps Engineers",
-    "url": "https://www.linkedin.com/jobs/view/4489789672/"
-   },
-   {
-    "employer": "CrowdStrike",
-    "id": "4474034042",
-    "location": "Bengaluru",
-    "title": "Engineer II - Site Reliability (Hybrid, IND)",
-    "url": "https://www.linkedin.com/jobs/view/4474034042/"
-   },
-   {
-    "employer": "Frontline Data Solutions",
-    "id": "4490949144",
-    "location": "India",
-    "title": "DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4490949144/"
-   },
-   {
-    "employer": "Nokia",
-    "id": "4490107126",
-    "location": "Bengaluru",
-    "title": "DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4490107126/"
-   },
-   {
-    "employer": "IntVerse.io",
-    "id": "4490900913",
-    "location": "Hyderabad",
-    "title": "Production Support Engineer (DevOps/SRE) – Pan India (Hybrid) | Immediate Joiners Only",
-    "url": "https://www.linkedin.com/jobs/view/4490900913/"
-   },
    {
     "employer": "Barclays",
     "id": "4490858167",
@@ -794,6 +697,69 @@
     "location": "Bengaluru",
     "title": "Site Reliability Engineer (4 to 8 Years) - Azure",
     "url": "https://www.linkedin.com/jobs/view/4494504847/"
+   },
+   {
+    "employer": "Synechron",
+    "id": "4496282509",
+    "location": "Gurugram",
+    "title": "Site Reliability Engineer (SRE)",
+    "url": "https://www.linkedin.com/jobs/view/4496282509/"
+   },
+   {
+    "employer": "(IND) Distinguished, Software Engineer",
+    "id": "4494558767",
+    "location": "Walmart Global Tech India",
+    "title": "<strong class=\"font-bold\" style=\"font-weight: 600;\">\"Site Reliability\" OR SRE OR DevOps OR \"Platform Engineer\"</strong>",
+    "url": "https://www.linkedin.com/jobs/view/4494558767/"
+   },
+   {
+    "employer": "Siemens Healthineers",
+    "id": "4495183341",
+    "location": "Bengaluru",
+    "title": "DevOps Engineer – Agentic Engineering",
+    "url": "https://www.linkedin.com/jobs/view/4495183341/"
+   },
+   {
+    "employer": "CGI",
+    "id": "4496782263",
+    "location": "Bengaluru",
+    "title": "Site Reliability Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4496782263/"
+   },
+   {
+    "employer": "Levi Strauss & Co.",
+    "id": "4497626139",
+    "location": "Bengaluru",
+    "title": "Engineer II, Systems Reliability Engineering",
+    "url": "https://www.linkedin.com/jobs/view/4497626139/"
+   },
+   {
+    "employer": "Litmus7",
+    "id": "4496748065",
+    "location": "Bengaluru",
+    "title": "SRE Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4496748065/"
+   },
+   {
+    "employer": "ArqAI Labs",
+    "id": "4494859995",
+    "location": "India",
+    "title": "Cloud Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4494859995/"
+   },
+   {
+    "employer": "JPMorganChase",
+    "id": "4496772717",
+    "location": "Bengaluru",
+    "title": "Software Engineer III-Docker/ECS/Kubernetes",
+    "url": "https://www.linkedin.com/jobs/view/4496772717/"
+   },
+   {
+    "employer": "STAFF, SOFTWARE ENGINEER",
+    "id": "4494878995",
+    "location": "Walmart Global Tech India",
+    "title": "<strong class=\"font-bold\" style=\"font-weight: 600;\">\"Site Reliability\" OR SRE OR DevOps OR \"Platform Engineer\"</strong>",
+    "url": "https://www.linkedin.com/jobs/view/4494878995/"
    }
   ],
   "Mastercard": [],
@@ -2024,11 +1990,15 @@
    "4494504847": "2026-12-02T05:42:42+00:00",
    "4494520594": "2026-12-01T06:44:50+00:00",
    "4494531159": "2026-12-01T06:44:50+00:00",
+   "4494558767": "2026-12-03T07:00:43+00:00",
    "4494603834": "2026-11-26T13:52:57+00:00",
    "4494648995": "2026-11-27T08:16:03+00:00",
+   "4494859995": "2026-12-03T07:00:43+00:00",
+   "4494878995": "2026-12-03T07:00:43+00:00",
    "4494900875": "2026-11-27T08:16:03+00:00",
    "4495009475": "2026-11-27T08:16:03+00:00",
    "4495097367": "2026-11-29T13:15:39+00:00",
+   "4495183341": "2026-12-03T07:00:43+00:00",
    "4495289005": "2026-11-27T08:16:03+00:00",
    "4495322169": "2026-11-29T13:15:39+00:00",
    "4495535034": "2026-11-28T12:54:11+00:00",
@@ -2040,9 +2010,14 @@
    "4495895489": "2026-11-29T13:15:39+00:00",
    "4495896194": "2026-11-29T13:15:39+00:00",
    "4495933043": "2026-12-02T05:42:42+00:00",
+   "4496282509": "2026-12-03T07:00:43+00:00",
    "4496320993": "2026-12-01T06:44:50+00:00",
    "4496327020": "2026-12-01T06:44:50+00:00",
-   "4496340021": "2026-12-01T06:44:50+00:00"
+   "4496340021": "2026-12-01T06:44:50+00:00",
+   "4496748065": "2026-12-03T07:00:43+00:00",
+   "4496772717": "2026-12-03T07:00:43+00:00",
+   "4496782263": "2026-12-03T07:00:43+00:00",
+   "4497626139": "2026-12-03T07:00:43+00:00"
   },
   "Mastercard": {
    "/job/Pune-India/Platform-Engineer-II_R-288632": "2026-09-28T13:45:49+00:00",
