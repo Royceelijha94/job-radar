@@ -83,48 +83,6 @@
   "Kong": [],
   "LinkedIn alerts": [
    {
-    "employer": "Barclays",
-    "id": "4490858167",
-    "location": "Pune Division",
-    "title": "DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4490858167/"
-   },
-   {
-    "employer": "JPMorganChase",
-    "id": "4490845422",
-    "location": "Hyderabad",
-    "title": "Infrastructure Engineer III- Storage & Automation",
-    "url": "https://www.linkedin.com/jobs/view/4490845422/"
-   },
-   {
-    "employer": "Capgemini",
-    "id": "4491491956",
-    "location": "Hyderabad",
-    "title": "Devops Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4491491956/"
-   },
-   {
-    "employer": "DwellFi",
-    "id": "4491820514",
-    "location": "India",
-    "title": "Site Reliability & DevOps Engineer (India - Remote)",
-    "url": "https://www.linkedin.com/jobs/view/4491820514/"
-   },
-   {
-    "employer": "NatWest Group",
-    "id": "4491769683",
-    "location": "Bengaluru",
-    "title": "Infrastructure engineer, SRE",
-    "url": "https://www.linkedin.com/jobs/view/4491769683/"
-   },
-   {
-    "employer": "InCred Financial Services",
-    "id": "4491820693",
-    "location": "Bengaluru",
-    "title": "DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4491820693/"
-   },
-   {
     "employer": "Razorpay",
     "id": "4491835667",
     "location": "Greater Bengaluru Area",
@@ -760,6 +718,27 @@
     "location": "Walmart Global Tech India",
     "title": "<strong class=\"font-bold\" style=\"font-weight: 600;\">\"Site Reliability\" OR SRE OR DevOps OR \"Platform Engineer\"</strong>",
     "url": "https://www.linkedin.com/jobs/view/4494878995/"
+   },
+   {
+    "employer": "JPMorganChase",
+    "id": "4497861034",
+    "location": "Bengaluru",
+    "title": "Infrastructure Engineer II -Kubernetes, Kafka and Python",
+    "url": "https://www.linkedin.com/jobs/view/4497861034/"
+   },
+   {
+    "employer": "Global Payments Inc.",
+    "id": "4497661963",
+    "location": "Pune/Pimpri-Chinchwad Area",
+    "title": "Associate Site Reliability Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4497661963/"
+   },
+   {
+    "employer": "Levi Strauss & Co.",
+    "id": "4473718391",
+    "location": "Bengaluru",
+    "title": "Engineer II, Systems Reliability Engineering",
+    "url": "https://www.linkedin.com/jobs/view/4473718391/"
    }
   ],
   "Mastercard": [],
@@ -795,14 +774,7 @@
   "Rubrik": [],
   "Salesforce": [],
   "Samsara": [],
-  "ServiceNow": [
-   {
-    "id": "744000163146999",
-    "location": "Hyderabad, India",
-    "title": "Software Engineer (Go & Kubernetes)",
-    "url": "https://jobs.smartrecruiters.com/ServiceNow/744000163146999"
-   }
-  ],
+  "ServiceNow": [],
   "Snowflake": [],
   "Snyk": [],
   "Stripe": [],
@@ -865,7 +837,7 @@
    "token": "atlan"
   },
   "Autodesk": {
-   "miss": "2026-12-01T06:44:50+00:00"
+   "miss": "2026-12-04T06:49:42+00:00"
   },
   "BharatPe": {
    "miss": "2026-12-02T05:42:42+00:00"
@@ -913,7 +885,7 @@
    "miss": "2026-12-02T05:42:42+00:00"
   },
   "CrowdStrike": {
-   "miss": "2026-11-30T15:15:22+00:00"
+   "miss": "2026-12-04T06:49:42+00:00"
   },
   "Darwinbox": {
    "miss": "2026-12-02T05:42:42+00:00"
@@ -989,7 +961,7 @@
    "miss": "2026-12-02T05:42:42+00:00"
   },
   "Intel": {
-   "miss": "2026-12-01T06:44:50+00:00"
+   "miss": "2026-12-04T06:49:42+00:00"
   },
   "JFrog": {
    "ats": "greenhouse",
@@ -1018,10 +990,10 @@
    "miss": "2026-12-02T05:42:42+00:00"
   },
   "Mastercard": {
-   "miss": "2026-12-01T06:44:50+00:00"
+   "miss": "2026-12-04T06:49:42+00:00"
   },
   "Micron": {
-   "miss": "2026-12-01T06:44:50+00:00"
+   "miss": "2026-12-04T06:49:42+00:00"
   },
   "Mindtickle": {
    "ats": "lever",
@@ -1174,7 +1146,7 @@
    "miss": "2026-12-02T05:42:42+00:00"
   },
   "Workday": {
-   "miss": "2026-12-01T06:44:50+00:00"
+   "miss": "2026-12-04T06:49:42+00:00"
   },
   "Yellow.ai": {
    "miss": "2026-12-02T05:42:42+00:00"
@@ -1603,6 +1575,7 @@
    "4473501586": "2026-10-01T13:04:37+00:00",
    "4473542330": "2026-10-01T13:04:37+00:00",
    "4473580174": "2026-10-01T13:04:37+00:00",
+   "4473718391": "2026-12-04T06:49:42+00:00",
    "4473724777": "2026-10-01T13:04:37+00:00",
    "4473728506": "2026-10-01T05:44:15+00:00",
    "4473730263": "2026-10-01T05:44:15+00:00",
@@ -2017,7 +1990,9 @@
    "4496748065": "2026-12-03T07:00:43+00:00",
    "4496772717": "2026-12-03T07:00:43+00:00",
    "4496782263": "2026-12-03T07:00:43+00:00",
-   "4497626139": "2026-12-03T07:00:43+00:00"
+   "4497626139": "2026-12-03T07:00:43+00:00",
+   "4497661963": "2026-12-04T06:49:42+00:00",
+   "4497861034": "2026-12-04T06:49:42+00:00"
   },
   "Mastercard": {
    "/job/Pune-India/Platform-Engineer-II_R-288632": "2026-09-28T13:45:49+00:00",
