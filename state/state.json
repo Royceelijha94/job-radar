@@ -8,6 +8,12 @@
   "Autodesk": [],
   "Bosch": [
    {
+    "id": "744000165178238",
+    "location": "pune, India",
+    "title": "Reliability Engineer _CV",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165178238"
+   },
+   {
     "id": "744000163412486",
     "location": "bangalore, India",
     "title": "Reliability Engineer _ Braking",
@@ -82,27 +88,6 @@
   "JFrog": [],
   "Kong": [],
   "LinkedIn alerts": [
-   {
-    "employer": "Razorpay",
-    "id": "4491835667",
-    "location": "Greater Bengaluru Area",
-    "title": "Site Reliability Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4491835667/"
-   },
-   {
-    "employer": "Deutsche Bank",
-    "id": "4492088220",
-    "location": "Bengaluru",
-    "title": "SRE - Reliability Engineer- AS",
-    "url": "https://www.linkedin.com/jobs/view/4492088220/"
-   },
-   {
-    "employer": "Citi",
-    "id": "4491860741",
-    "location": "Pune Division",
-    "title": "Junior DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4491860741/"
-   },
    {
     "employer": "American Express",
     "id": "4492157220",
@@ -793,6 +778,12 @@
   "Yugabyte": [],
   "Zeta": [
    {
+    "id": "4dfd3df1-9520-4e20-9b9b-3a1fa80ad323",
+    "location": "Hyderabad",
+    "title": "Site Reliability Engineer II",
+    "url": "https://jobs.lever.co/zeta/4dfd3df1-9520-4e20-9b9b-3a1fa80ad323"
+   },
+   {
     "id": "f827a249-2537-4f7f-aade-25b829fc13f2",
     "location": "Bangalore",
     "title": "Site Reliability Engineer- II",
@@ -1297,7 +1288,8 @@
    "744000161475293": "2026-11-13T17:40:23+00:00",
    "744000162064084": "2026-11-17T13:13:47+00:00",
    "744000163412486": "2026-11-24T14:46:33+00:00",
-   "744000164718928": "2026-12-02T05:42:42+00:00"
+   "744000164718928": "2026-12-02T05:42:42+00:00",
+   "744000165178238": "2026-12-04T16:55:34+00:00"
   },
   "Bybit": {},
   "CRED": {},
