@@ -95,104 +95,6 @@
   "Kong": [],
   "LinkedIn alerts": [
    {
-    "employer": "American Express",
-    "id": "4492157220",
-    "location": "Bengaluru",
-    "title": "Infrastructure Engineer II",
-    "url": "https://www.linkedin.com/jobs/view/4492157220/"
-   },
-   {
-    "employer": "American Express",
-    "id": "4492139991",
-    "location": "Gurugram",
-    "title": "Infrastructure Engineer II",
-    "url": "https://www.linkedin.com/jobs/view/4492139991/"
-   },
-   {
-    "employer": "American Express",
-    "id": "4492146810",
-    "location": "Gurugram",
-    "title": "Infrastructure Engineer III",
-    "url": "https://www.linkedin.com/jobs/view/4492146810/"
-   },
-   {
-    "employer": "American Express",
-    "id": "4492153293",
-    "location": "Bengaluru",
-    "title": "Infrastructure Engineer II",
-    "url": "https://www.linkedin.com/jobs/view/4492153293/"
-   },
-   {
-    "employer": "Cisco",
-    "id": "4492475818",
-    "location": "Bengaluru",
-    "title": "Site Reliability Engineer - Python, Splunk- Telecom Product - 7+ Years",
-    "url": "https://www.linkedin.com/jobs/view/4492475818/"
-   },
-   {
-    "employer": "Cisco",
-    "id": "4492466713",
-    "location": "Bengaluru",
-    "title": "Site Reliability Engineer - Python, Splunk- Telecom Product - 4+ Years",
-    "url": "https://www.linkedin.com/jobs/view/4492466713/"
-   },
-   {
-    "employer": "slice",
-    "id": "4492911272",
-    "location": "Greater Bengaluru Area",
-    "title": "Site Reliability Engineer - 2",
-    "url": "https://www.linkedin.com/jobs/view/4492911272/"
-   },
-   {
-    "employer": "Kotak Mahindra Bank",
-    "id": "4492920155",
-    "location": "Bengaluru",
-    "title": "DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4492920155/"
-   },
-   {
-    "employer": "RockED Research & Development Private Limited",
-    "id": "4491691619",
-    "location": "Bengaluru",
-    "title": "DevOps & AI Infrastructure Engineer (SDE-2)",
-    "url": "https://www.linkedin.com/jobs/view/4491691619/"
-   },
-   {
-    "employer": "Kantiv",
-    "id": "4492456926",
-    "location": "India",
-    "title": "DevOps Engineer - Security and Compliance",
-    "url": "https://www.linkedin.com/jobs/view/4492456926/"
-   },
-   {
-    "employer": "Jobgether",
-    "id": "4492545394",
-    "location": "India",
-    "title": "SRE Software Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4492545394/"
-   },
-   {
-    "employer": "DHL",
-    "id": "4487265715",
-    "location": "Chennai",
-    "title": "DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4487265715/"
-   },
-   {
-    "employer": "UST",
-    "id": "4468377856",
-    "location": "Bengaluru",
-    "title": "Developer III - DevOps Engineering",
-    "url": "https://www.linkedin.com/jobs/view/4468377856/"
-   },
-   {
-    "employer": "NTT DATA North America",
-    "id": "4476903788",
-    "location": "Bangalore Urban",
-    "title": "SRE Consultant",
-    "url": "https://www.linkedin.com/jobs/view/4476903788/"
-   },
-   {
     "employer": "Jobgether",
     "id": "4492558481",
     "location": "India",
@@ -744,6 +646,69 @@
     "location": "Bengaluru",
     "title": "Infrastructure Engineer III-  F5 Load balancing",
     "url": "https://www.linkedin.com/jobs/view/4498205168/"
+   },
+   {
+    "employer": "Virima",
+    "id": "4497504683",
+    "location": "Bengaluru",
+    "title": "DevOps Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4497504683/"
+   },
+   {
+    "employer": "Miratech",
+    "id": "4495794396",
+    "location": "Bengaluru",
+    "title": "DevOps Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4495794396/"
+   },
+   {
+    "employer": "Insight Global",
+    "id": "4497304341",
+    "location": "India",
+    "title": "Site Reliability Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4497304341/"
+   },
+   {
+    "employer": "Data Eminence",
+    "id": "4497179838",
+    "location": "India",
+    "title": "Cloud Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4497179838/"
+   },
+   {
+    "employer": "Shogo AI",
+    "id": "4495423234",
+    "location": "Bengaluru",
+    "title": "Devops - SRE Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4495423234/"
+   },
+   {
+    "employer": "ME",
+    "id": "4495768858",
+    "location": "Bengaluru",
+    "title": "Site Reliability Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4495768858/"
+   },
+   {
+    "employer": "eBay",
+    "id": "4488509448",
+    "location": "Bengaluru",
+    "title": "Software Engineer - Cloud SRE",
+    "url": "https://www.linkedin.com/jobs/view/4488509448/"
+   },
+   {
+    "employer": "Deloitte",
+    "id": "4497150188",
+    "location": "Hyderabad",
+    "title": "Applied AI SRE Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4497150188/"
+   },
+   {
+    "employer": "Enterprise Bot",
+    "id": "4495790308",
+    "location": "Bengaluru",
+    "title": "DevOps Engineer - Kubernetes (2-3 Years Experience)",
+    "url": "https://www.linkedin.com/jobs/view/4495790308/"
    }
   ],
   "Mastercard": [],
@@ -1868,6 +1833,7 @@
    "4488468230": "2026-11-08T13:15:08+00:00",
    "4488497908": "2026-11-08T05:53:37+00:00",
    "4488502435": "2026-11-13T17:40:23+00:00",
+   "4488509448": "2026-12-05T20:21:55+00:00",
    "4488548089": "2026-11-14T14:59:00+00:00",
    "4488637216": "2026-11-12T09:43:57+00:00",
    "4488653181": "2026-11-12T09:43:57+00:00",
@@ -1987,11 +1953,15 @@
    "4495183341": "2026-12-03T07:00:43+00:00",
    "4495289005": "2026-11-27T08:16:03+00:00",
    "4495322169": "2026-11-29T13:15:39+00:00",
+   "4495423234": "2026-12-05T20:21:55+00:00",
    "4495535034": "2026-11-28T12:54:11+00:00",
    "4495587397": "2026-11-28T12:54:11+00:00",
    "4495597879": "2026-11-29T13:15:39+00:00",
    "4495605548": "2026-11-30T15:15:22+00:00",
    "4495695750": "2026-12-02T05:42:42+00:00",
+   "4495768858": "2026-12-05T20:21:55+00:00",
+   "4495790308": "2026-12-05T20:21:55+00:00",
+   "4495794396": "2026-12-05T20:21:55+00:00",
    "4495883875": "2026-11-29T13:15:39+00:00",
    "4495895489": "2026-11-29T13:15:39+00:00",
    "4495896194": "2026-11-29T13:15:39+00:00",
@@ -2003,6 +1973,10 @@
    "4496748065": "2026-12-03T07:00:43+00:00",
    "4496772717": "2026-12-03T07:00:43+00:00",
    "4496782263": "2026-12-03T07:00:43+00:00",
+   "4497150188": "2026-12-05T20:21:55+00:00",
+   "4497179838": "2026-12-05T20:21:55+00:00",
+   "4497304341": "2026-12-05T20:21:55+00:00",
+   "4497504683": "2026-12-05T20:21:55+00:00",
    "4497626139": "2026-12-03T07:00:43+00:00",
    "4497661963": "2026-12-04T06:49:42+00:00",
    "4497861034": "2026-12-04T06:49:42+00:00",
