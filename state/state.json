@@ -95,55 +95,6 @@
   "Kong": [],
   "LinkedIn alerts": [
    {
-    "employer": "EY",
-    "id": "4491939605",
-    "location": "Kochi",
-    "title": "DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4491939605/"
-   },
-   {
-    "employer": "IDFC FIRST Bank",
-    "id": "4491999559",
-    "location": "Hyderabad",
-    "title": "DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4491999559/"
-   },
-   {
-    "employer": "Ascendion",
-    "id": "4492810127",
-    "location": "Bengaluru",
-    "title": "Site Reliability Engineers",
-    "url": "https://www.linkedin.com/jobs/view/4492810127/"
-   },
-   {
-    "employer": "Phenom",
-    "id": "4492943897",
-    "location": "Hyderabad",
-    "title": "Site Reliability Engineer II",
-    "url": "https://www.linkedin.com/jobs/view/4492943897/"
-   },
-   {
-    "employer": "Optum India",
-    "id": "4492952760",
-    "location": "Noida",
-    "title": "DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4492952760/"
-   },
-   {
-    "employer": "HNR Tech",
-    "id": "4491920708",
-    "location": "Mumbai",
-    "title": "Platform Engineer — MySQL DBA / Linux / Networking / AWS",
-    "url": "https://www.linkedin.com/jobs/view/4491920708/"
-   },
-   {
-    "employer": "Staff, Software Engineer",
-    "id": "4474839529",
-    "location": "Walmart Global Tech India",
-    "title": "<strong class=\"font-bold\" style=\"font-weight: 600;\">\"Site Reliability\" OR SRE OR DevOps OR \"Platform Engineer\"</strong>",
-    "url": "https://www.linkedin.com/jobs/view/4474839529/"
-   },
-   {
     "employer": "JPMorganChase",
     "id": "4493289051",
     "location": "Hyderabad",
@@ -674,6 +625,48 @@
     "location": "Bengaluru",
     "title": "DevOps Engineer - Kubernetes (2-3 Years Experience)",
     "url": "https://www.linkedin.com/jobs/view/4495790308/"
+   },
+   {
+    "employer": "STAFF, SOFTWARE ENGINEER",
+    "id": "4488935497",
+    "location": "Walmart Global Tech India",
+    "title": "<strong class=\"font-bold\" style=\"font-weight: 600;\">\"Site Reliability\" OR SRE OR DevOps OR \"Platform Engineer\"</strong>",
+    "url": "https://www.linkedin.com/jobs/view/4488935497/"
+   },
+   {
+    "employer": "Barclays",
+    "id": "4495447901",
+    "location": "Pune Division",
+    "title": "Cloud Platform Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4495447901/"
+   },
+   {
+    "employer": "Citi",
+    "id": "4497547440",
+    "location": "Pune Division",
+    "title": "DevOps Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4497547440/"
+   },
+   {
+    "employer": "Eurofins",
+    "id": "4498524566",
+    "location": "Bengaluru",
+    "title": "DevOps Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4498524566/"
+   },
+   {
+    "employer": "Allianz Technology",
+    "id": "4498537134",
+    "location": "Pune Division",
+    "title": "DevOps Engineer Claude Enterprise_3238",
+    "url": "https://www.linkedin.com/jobs/view/4498537134/"
+   },
+   {
+    "employer": "The Adlakha Group",
+    "id": "4497560854",
+    "location": "Pune/Pimpri-Chinchwad Area",
+    "title": "DevOps & IT Infrastructure Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4497560854/"
    }
   ],
   "Mastercard": [],
@@ -1807,6 +1800,7 @@
    "4488689342": "2026-11-13T09:26:41+00:00",
    "4488766263": "2026-11-09T18:42:14+00:00",
    "4488799802": "2026-11-10T12:32:05+00:00",
+   "4488935497": "2026-12-06T13:18:35+00:00",
    "4489071052": "2026-11-13T09:26:41+00:00",
    "4489239849": "2026-11-14T14:59:00+00:00",
    "4489239850": "2026-11-14T06:10:05+00:00",
@@ -1919,6 +1913,7 @@
    "4495289005": "2026-11-27T08:16:03+00:00",
    "4495322169": "2026-11-29T13:15:39+00:00",
    "4495423234": "2026-12-05T20:21:55+00:00",
+   "4495447901": "2026-12-06T13:18:35+00:00",
    "4495535034": "2026-11-28T12:54:11+00:00",
    "4495587397": "2026-11-28T12:54:11+00:00",
    "4495597879": "2026-11-29T13:15:39+00:00",
@@ -1942,11 +1937,15 @@
    "4497179838": "2026-12-05T20:21:55+00:00",
    "4497304341": "2026-12-05T20:21:55+00:00",
    "4497504683": "2026-12-05T20:21:55+00:00",
+   "4497547440": "2026-12-06T13:18:35+00:00",
+   "4497560854": "2026-12-06T13:18:35+00:00",
    "4497626139": "2026-12-03T07:00:43+00:00",
    "4497661963": "2026-12-04T06:49:42+00:00",
    "4497861034": "2026-12-04T06:49:42+00:00",
    "4498205168": "2026-12-05T10:35:50+00:00",
-   "4498208680": "2026-12-05T10:35:50+00:00"
+   "4498208680": "2026-12-05T10:35:50+00:00",
+   "4498524566": "2026-12-06T13:18:35+00:00",
+   "4498537134": "2026-12-06T13:18:35+00:00"
   },
   "Mastercard": {
    "/job/Pune-India/Platform-Engineer-II_R-288632": "2026-09-28T13:45:49+00:00",
