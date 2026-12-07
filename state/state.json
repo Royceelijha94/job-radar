@@ -91,30 +91,16 @@
   "Hevo Data": [],
   "InMobi": [],
   "Intel": [],
-  "JFrog": [],
+  "JFrog": [
+   {
+    "id": "8420240",
+    "location": "Bengaluru",
+    "title": "DevOps Engineer",
+    "url": "https://join.jfrog.com/job/?job=8420240&gh_jid=8420240"
+   }
+  ],
   "Kong": [],
   "LinkedIn alerts": [
-   {
-    "employer": "JPMorganChase",
-    "id": "4493289051",
-    "location": "Hyderabad",
-    "title": "Infrastructure Engineer III- F5",
-    "url": "https://www.linkedin.com/jobs/view/4493289051/"
-   },
-   {
-    "employer": "JPMorganChase",
-    "id": "4493279230",
-    "location": "Bengaluru",
-    "title": "Infrastructure Engineer III- Storage & Automation",
-    "url": "https://www.linkedin.com/jobs/view/4493279230/"
-   },
-   {
-    "employer": "Pythian",
-    "id": "4483469602",
-    "location": "India",
-    "title": "DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4483469602/"
-   },
    {
     "employer": "EY",
     "id": "4493716283",
@@ -667,6 +653,27 @@
     "location": "Pune/Pimpri-Chinchwad Area",
     "title": "DevOps & IT Infrastructure Engineer",
     "url": "https://www.linkedin.com/jobs/view/4497560854/"
+   },
+   {
+    "employer": "Scoutit",
+    "id": "4497776815",
+    "location": "Bengaluru",
+    "title": "DevOps Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4497776815/"
+   },
+   {
+    "employer": "India's Future Investors - Money Entertainment Reality Show",
+    "id": "4496188036",
+    "location": "India",
+    "title": "DevOps Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4496188036/"
+   },
+   {
+    "employer": "Scoutit",
+    "id": "4497788218",
+    "location": "Bengaluru",
+    "title": "Cloud Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4497788218/"
    }
   ],
   "Mastercard": [],
@@ -771,7 +778,7 @@
    "token": "atlan"
   },
   "Autodesk": {
-   "miss": "2026-12-04T06:49:42+00:00"
+   "miss": "2026-12-07T15:05:42+00:00"
   },
   "BharatPe": {
    "miss": "2026-12-05T10:35:50+00:00"
@@ -819,7 +826,7 @@
    "miss": "2026-12-05T10:35:50+00:00"
   },
   "CrowdStrike": {
-   "miss": "2026-12-04T06:49:42+00:00"
+   "miss": "2026-12-07T15:05:42+00:00"
   },
   "Darwinbox": {
    "miss": "2026-12-05T10:35:50+00:00"
@@ -895,7 +902,7 @@
    "miss": "2026-12-05T10:35:50+00:00"
   },
   "Intel": {
-   "miss": "2026-12-04T06:49:42+00:00"
+   "miss": "2026-12-07T15:05:42+00:00"
   },
   "JFrog": {
    "ats": "greenhouse",
@@ -924,10 +931,10 @@
    "miss": "2026-12-05T10:35:50+00:00"
   },
   "Mastercard": {
-   "miss": "2026-12-04T06:49:42+00:00"
+   "miss": "2026-12-07T15:05:42+00:00"
   },
   "Micron": {
-   "miss": "2026-12-04T06:49:42+00:00"
+   "miss": "2026-12-07T15:05:42+00:00"
   },
   "Mindtickle": {
    "ats": "lever",
@@ -1080,7 +1087,7 @@
    "miss": "2026-12-05T10:35:50+00:00"
   },
   "Workday": {
-   "miss": "2026-12-04T06:49:42+00:00"
+   "miss": "2026-12-07T15:05:42+00:00"
   },
   "Yellow.ai": {
    "miss": "2026-12-05T10:35:50+00:00"
@@ -1281,7 +1288,9 @@
   "Intel": {
    "/job/India-Bangalore/Product-Quality-and-Reliability-Engineer_JR0288827": "2026-11-02T15:39:30+00:00"
   },
-  "JFrog": {},
+  "JFrog": {
+   "8420240": "2026-12-07T15:05:42+00:00"
+  },
   "Kong": {},
   "LinkedIn alerts": {
    "4088721163": "2026-10-19T13:00:35+00:00",
@@ -1926,6 +1935,7 @@
    "4495895489": "2026-11-29T13:15:39+00:00",
    "4495896194": "2026-11-29T13:15:39+00:00",
    "4495933043": "2026-12-02T05:42:42+00:00",
+   "4496188036": "2026-12-07T15:05:42+00:00",
    "4496282509": "2026-12-03T07:00:43+00:00",
    "4496320993": "2026-12-01T06:44:50+00:00",
    "4496327020": "2026-12-01T06:44:50+00:00",
@@ -1941,6 +1951,8 @@
    "4497560854": "2026-12-06T13:18:35+00:00",
    "4497626139": "2026-12-03T07:00:43+00:00",
    "4497661963": "2026-12-04T06:49:42+00:00",
+   "4497776815": "2026-12-07T15:05:42+00:00",
+   "4497788218": "2026-12-07T15:05:42+00:00",
    "4497861034": "2026-12-04T06:49:42+00:00",
    "4498205168": "2026-12-05T10:35:50+00:00",
    "4498208680": "2026-12-05T10:35:50+00:00",
