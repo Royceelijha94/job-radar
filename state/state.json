@@ -86,7 +86,14 @@
   ],
   "Docker": [],
   "Druva": [],
-  "Elastic": [],
+  "Elastic": [
+   {
+    "id": "8457046",
+    "location": "Australia; India",
+    "title": "Site Reliability Engineer, Platform Infrastructure",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8457046&gh_jid=8457046"
+   }
+  ],
   "Fi Money": [],
   "Fivetran": [],
   "Freshworks": [],
@@ -108,55 +115,6 @@
   ],
   "Kong": [],
   "LinkedIn alerts": [
-   {
-    "employer": "EY",
-    "id": "4493716283",
-    "location": "Bengaluru",
-    "title": "DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4493716283/"
-   },
-   {
-    "employer": "EY",
-    "id": "4493711467",
-    "location": "Gurugram",
-    "title": "DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4493711467/"
-   },
-   {
-    "employer": "Scoutit",
-    "id": "4493762225",
-    "location": "India",
-    "title": "DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4493762225/"
-   },
-   {
-    "employer": "Global Payments Inc.",
-    "id": "4493630397",
-    "location": "Pune/Pimpri-Chinchwad Area",
-    "title": "Cloud Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4493630397/"
-   },
-   {
-    "employer": "SwiftB2B",
-    "id": "4493613457",
-    "location": "Bengaluru",
-    "title": "DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4493613457/"
-   },
-   {
-    "employer": "ADB SAFEGATE",
-    "id": "4493759297",
-    "location": "Hyderabad",
-    "title": "Azure DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4493759297/"
-   },
-   {
-    "employer": "Sigmoid",
-    "id": "4492057099",
-    "location": "Bengaluru",
-    "title": "DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4492057099/"
-   },
    {
     "employer": "Cisco",
     "id": "4493933828",
@@ -681,6 +639,41 @@
     "location": "Bengaluru",
     "title": "Cloud Engineer",
     "url": "https://www.linkedin.com/jobs/view/4497788218/"
+   },
+   {
+    "employer": "IG Group",
+    "id": "4496457252",
+    "location": "Bengaluru",
+    "title": "Infrastructure Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4496457252/"
+   },
+   {
+    "employer": "7-Eleven Global Solution Center – India",
+    "id": "4496440197",
+    "location": "Bengaluru",
+    "title": "Platform Engineer I",
+    "url": "https://www.linkedin.com/jobs/view/4496440197/"
+   },
+   {
+    "employer": "Wabtec Corporation",
+    "id": "4499234277",
+    "location": "Bengaluru",
+    "title": "DevOps Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4499234277/"
+   },
+   {
+    "employer": "7-Eleven Global Solution Center – India",
+    "id": "4496431517",
+    "location": "Bengaluru",
+    "title": "Platform Engineer II",
+    "url": "https://www.linkedin.com/jobs/view/4496431517/"
+   },
+   {
+    "employer": "Clevanoo LLC",
+    "id": "4498406704",
+    "location": "Pune City",
+    "title": "DevOps Engineer I – AWS & AI",
+    "url": "https://www.linkedin.com/jobs/view/4498406704/"
    }
   ],
   "Mastercard": [],
@@ -714,14 +707,7 @@
   "Red Hat": [],
   "Redis": [],
   "Rubrik": [],
-  "Salesforce": [
-   {
-    "id": "/job/India---Hyderabad/Software-Engineering-MTS_JR338172-1",
-    "location": "India - Hyderabad, India - Bangalore",
-    "title": "Software Engineering, SMTS/MTS (Backend + Kubernetes/Docker/Helm)",
-    "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Software-Engineering-MTS_JR338172-1"
-   }
-  ],
+  "Salesforce": [],
   "Samsara": [],
   "ServiceNow": [],
   "Snowflake": [],
@@ -765,23 +751,23 @@
  },
  "resolved": {
   "AMD": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Acko": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Aerospike": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Airbyte": {
    "ats": "ashby",
    "token": "airbyte"
   },
   "Akamai": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Angel One": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Astronomer": {
    "ats": "ashby",
@@ -795,7 +781,7 @@
    "miss": "2026-12-07T15:05:42+00:00"
   },
   "BharatPe": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Bosch": {
    "ats": "smartrecruiters",
@@ -806,10 +792,10 @@
    "token": "bybit"
   },
   "Cashfree Payments": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Chargebee": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "CircleCI": {
    "ats": "greenhouse",
@@ -824,36 +810,36 @@
    "token": "cloudflare"
   },
   "Cohesity": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "CoinDCX": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "CoinSwitch": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Coinbase": {
    "ats": "greenhouse",
    "token": "coinbase"
   },
   "Couchbase": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "CrowdStrike": {
    "miss": "2026-12-07T15:05:42+00:00"
   },
   "Darwinbox": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Datadog": {
    "ats": "greenhouse",
    "token": "datadog"
   },
   "Delhivery": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Dell Technologies": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "DigitalOcean": {
    "ats": "greenhouse",
@@ -864,14 +850,14 @@
    "token": "docker"
   },
   "Dream11": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Druva": {
    "ats": "greenhouse",
    "token": "druva"
   },
   "Dubizzle Group": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Fi Money": {
    "ats": "lever",
@@ -882,10 +868,10 @@
    "token": "fivetran"
   },
   "G42": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Games24x7": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Glance": {
    "ats": "greenhouse",
@@ -896,24 +882,24 @@
    "token": "gleanwork"
   },
   "Gupshup": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Hasura": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Hevo Data": {
    "ats": "lever",
    "token": "hevodata"
   },
   "Icertis": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "InMobi": {
    "ats": "greenhouse",
    "token": "inmobi"
   },
   "Innovaccer": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Intel": {
    "miss": "2026-12-07T15:05:42+00:00"
@@ -923,26 +909,26 @@
    "token": "jfrog"
   },
   "Jupiter Money": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Juspay": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Kitopi": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Kong": {
    "ats": "ashby",
    "token": "kong"
   },
   "LeadSquared": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Lenskart": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "MakeMyTrip": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Mastercard": {
    "miss": "2026-12-07T15:05:42+00:00"
@@ -959,27 +945,27 @@
    "token": "mongodb"
   },
   "Myntra": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Navi": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "New Relic": {
    "ats": "greenhouse",
    "token": "newrelic"
   },
   "Nykaa": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Observe.AI": {
    "ats": "greenhouse",
    "token": "observeai"
   },
   "Ola": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "PB Fintech (Policybazaar)": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "PagerDuty": {
    "ats": "greenhouse",
@@ -994,40 +980,40 @@
    "token": "percona"
   },
   "Physics Wallah": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Pine Labs": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Property Finder": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Pure Storage": {
    "ats": "greenhouse",
    "token": "purestorage"
   },
   "Qualcomm": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Rapido": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Redis": {
    "ats": "ashby",
    "token": "redis"
   },
   "Rippling": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "SUSE": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Samsara": {
    "ats": "greenhouse",
    "token": "samsara"
   },
   "ShareChat": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Snowflake": {
    "ats": "ashby",
@@ -1038,10 +1024,10 @@
    "token": "snyk"
   },
   "Sourcegraph": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Sprinto": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Stripe": {
    "ats": "greenhouse",
@@ -1060,7 +1046,7 @@
    "token": "sysdig"
   },
   "Tabby": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Tailscale": {
    "ats": "greenhouse",
@@ -1075,59 +1061,59 @@
    "token": "tekion"
   },
   "Tesco": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Thoughtworks": {
    "ats": "ashby",
    "token": "thoughtworks"
   },
   "Udaan": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Uniphore": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Upstox": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Urban Company": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Vercel": {
    "ats": "greenhouse",
    "token": "vercel"
   },
   "Whatfix": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Workday": {
    "miss": "2026-12-07T15:05:42+00:00"
   },
   "Yellow.ai": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Yugabyte": {
    "ats": "greenhouse",
    "token": "yugabyte"
   },
   "Zendesk": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Zepto": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "Zeta": {
    "ats": "lever",
    "token": "zeta"
   },
   "Zetwerk": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "slice": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   },
   "upGrad": {
-   "miss": "2026-12-05T10:35:50+00:00"
+   "miss": "2026-12-08T18:09:10+00:00"
   }
  },
  "seeded": [
@@ -1284,7 +1270,8 @@
   "Docker": {},
   "Druva": {},
   "Elastic": {
-   "8237463": "2026-09-29T16:29:02+00:00"
+   "8237463": "2026-09-29T16:29:02+00:00",
+   "8457046": "2026-12-08T18:09:10+00:00"
   },
   "Fi Money": {},
   "Fivetran": {},
@@ -1955,6 +1942,9 @@
    "4496320993": "2026-12-01T06:44:50+00:00",
    "4496327020": "2026-12-01T06:44:50+00:00",
    "4496340021": "2026-12-01T06:44:50+00:00",
+   "4496431517": "2026-12-08T18:09:10+00:00",
+   "4496440197": "2026-12-08T18:09:10+00:00",
+   "4496457252": "2026-12-08T18:09:10+00:00",
    "4496748065": "2026-12-03T07:00:43+00:00",
    "4496772717": "2026-12-03T07:00:43+00:00",
    "4496782263": "2026-12-03T07:00:43+00:00",
@@ -1971,8 +1961,10 @@
    "4497861034": "2026-12-04T06:49:42+00:00",
    "4498205168": "2026-12-05T10:35:50+00:00",
    "4498208680": "2026-12-05T10:35:50+00:00",
+   "4498406704": "2026-12-08T18:09:10+00:00",
    "4498524566": "2026-12-06T13:18:35+00:00",
-   "4498537134": "2026-12-06T13:18:35+00:00"
+   "4498537134": "2026-12-06T13:18:35+00:00",
+   "4499234277": "2026-12-08T18:09:10+00:00"
   },
   "Mastercard": {
    "/job/Pune-India/Platform-Engineer-II_R-288632": "2026-09-28T13:45:49+00:00",
