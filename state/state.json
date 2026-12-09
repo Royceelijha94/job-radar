@@ -20,12 +20,6 @@
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165178238"
    },
    {
-    "id": "744000163412486",
-    "location": "bangalore, India",
-    "title": "Reliability Engineer _ Braking",
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163412486"
-   },
-   {
     "id": "744000160793069",
     "location": "bengaluru, India",
     "title": "DevOps/MLOps Specialist",
@@ -108,41 +102,6 @@
   ],
   "Kong": [],
   "LinkedIn alerts": [
-   {
-    "employer": "Cisco",
-    "id": "4493933828",
-    "location": "Bengaluru",
-    "title": "Site Reliability Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4493933828/"
-   },
-   {
-    "employer": "H&M",
-    "id": "4494109459",
-    "location": "Bengaluru",
-    "title": "Junior Site Reliability Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4494109459/"
-   },
-   {
-    "employer": "slice",
-    "id": "4493994701",
-    "location": "Bengaluru",
-    "title": "Site Reliability Engineer - 3",
-    "url": "https://www.linkedin.com/jobs/view/4493994701/"
-   },
-   {
-    "employer": "Concentrix",
-    "id": "4492392860",
-    "location": "Bengaluru East",
-    "title": "SRE/ DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4492392860/"
-   },
-   {
-    "employer": "Molex",
-    "id": "4484306730",
-    "location": "Bengaluru",
-    "title": "Cloud Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4484306730/"
-   },
    {
     "employer": "Deltek",
     "id": "4494603834",
@@ -695,6 +654,41 @@
     "location": "Bengaluru",
     "title": "Software Engineer(Go/Python, AWS/GCP/Azure/ Bigquery,Kubernetes , Docker CI/CD)",
     "url": "https://www.linkedin.com/jobs/view/4497425104/"
+   },
+   {
+    "employer": "Trovex.ai",
+    "id": "4496844061",
+    "location": "India",
+    "title": "DevOps Engineer – GCP & Cloud Infrastructure",
+    "url": "https://www.linkedin.com/jobs/view/4496844061/"
+   },
+   {
+    "employer": "Qualys",
+    "id": "4489732965",
+    "location": "Pune Division",
+    "title": "Site Reliability Engineer, Incident Management",
+    "url": "https://www.linkedin.com/jobs/view/4489732965/"
+   },
+   {
+    "employer": "CGI",
+    "id": "4499286390",
+    "location": "Bengaluru",
+    "title": "DevOps Engineer-Kubernetes (4-8 Years)",
+    "url": "https://www.linkedin.com/jobs/view/4499286390/"
+   },
+   {
+    "employer": "Rohde & Schwarz",
+    "id": "4497319489",
+    "location": "New Delhi",
+    "title": "DevOps Engineer (CI/CD)",
+    "url": "https://www.linkedin.com/jobs/view/4497319489/"
+   },
+   {
+    "employer": "EliteSquad.AI",
+    "id": "4497409763",
+    "location": "India",
+    "title": "DevOps Platform Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4497409763/"
    }
   ],
   "Mastercard": [],
@@ -753,6 +747,12 @@
     "location": "Hyderabad",
     "title": "Site Reliability Engineer II",
     "url": "https://jobs.lever.co/zeta/4dfd3df1-9520-4e20-9b9b-3a1fa80ad323"
+   },
+   {
+    "id": "4348c6d2-1d2e-487e-ba16-ea48881de935",
+    "location": "Mumbai",
+    "title": "Site Reliability Engineer- II",
+    "url": "https://jobs.lever.co/zeta/4348c6d2-1d2e-487e-ba16-ea48881de935"
    },
    {
     "id": "f827a249-2537-4f7f-aade-25b829fc13f2",
@@ -1845,6 +1845,7 @@
    "4489565747": "2026-11-15T09:15:01+00:00",
    "4489619966": "2026-11-12T09:43:57+00:00",
    "4489721367": "2026-11-17T13:13:47+00:00",
+   "4489732965": "2026-12-09T20:42:43+00:00",
    "4489789672": "2026-11-18T17:11:50+00:00",
    "4489790952": "2026-11-18T07:16:07+00:00",
    "4489792845": "2026-11-18T07:16:07+00:00",
@@ -1970,9 +1971,12 @@
    "4496748065": "2026-12-03T07:00:43+00:00",
    "4496772717": "2026-12-03T07:00:43+00:00",
    "4496782263": "2026-12-03T07:00:43+00:00",
+   "4496844061": "2026-12-09T20:42:43+00:00",
    "4497150188": "2026-12-05T20:21:55+00:00",
    "4497179838": "2026-12-05T20:21:55+00:00",
    "4497304341": "2026-12-05T20:21:55+00:00",
+   "4497319489": "2026-12-09T20:42:43+00:00",
+   "4497409763": "2026-12-09T20:42:43+00:00",
    "4497414292": "2026-12-09T04:44:20+00:00",
    "4497425104": "2026-12-09T04:44:20+00:00",
    "4497504683": "2026-12-05T20:21:55+00:00",
@@ -1989,6 +1993,7 @@
    "4498524566": "2026-12-06T13:18:35+00:00",
    "4498537134": "2026-12-06T13:18:35+00:00",
    "4499234277": "2026-12-08T18:09:10+00:00",
+   "4499286390": "2026-12-09T20:42:43+00:00",
    "4499412579": "2026-12-09T04:44:20+00:00"
   },
   "Mastercard": {
@@ -2074,6 +2079,7 @@
   "Workday": {},
   "Yugabyte": {},
   "Zeta": {
+   "4348c6d2-1d2e-487e-ba16-ea48881de935": "2026-12-09T20:42:43+00:00",
    "4dfd3df1-9520-4e20-9b9b-3a1fa80ad323": "2026-10-30T12:44:53+00:00",
    "5eb7a75b-312c-4759-8813-70e67b5d4109": "2026-09-23T21:15:40+00:00",
    "803792f5-0e9c-45bc-82ce-c0a552ce0cf8": "2026-09-23T21:15:40+00:00",
