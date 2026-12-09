@@ -2,14 +2,7 @@
  "open": {
   "Adobe": [],
   "Airbyte": [],
-  "Amazon (AWS)": [
-   {
-    "id": "10622885",
-    "location": "Mumbai, Maharashtra, IND",
-    "title": "Data Center Infrastructure Engineer, Fire Protection, Mech, Fire and Water System Engineering",
-    "url": "https://www.amazon.jobs/en/jobs/10622885/data-center-infrastructure-engineer-fire-protection-mech-fire-and-water-system-engineering"
-   }
-  ],
+  "Amazon (AWS)": [],
   "Astronomer": [],
   "Atlan": [],
   "Autodesk": [],
@@ -674,6 +667,34 @@
     "location": "Pune City",
     "title": "DevOps Engineer I – AWS & AI",
     "url": "https://www.linkedin.com/jobs/view/4498406704/"
+   },
+   {
+    "employer": "Deutsche Bank",
+    "id": "4499412579",
+    "location": "Pune Division",
+    "title": "Tooling & Automation Site Reliability Engineering (SRE), AVP",
+    "url": "https://www.linkedin.com/jobs/view/4499412579/"
+   },
+   {
+    "employer": "Apple",
+    "id": "4497414292",
+    "location": "Bengaluru",
+    "title": "DevOps Engineer, Retail Engineering",
+    "url": "https://www.linkedin.com/jobs/view/4497414292/"
+   },
+   {
+    "employer": "Caterpillar Inc.",
+    "id": "4496089093",
+    "location": "Bengaluru East",
+    "title": "IT Analyst Applications (AWS Cloud Engineer )",
+    "url": "https://www.linkedin.com/jobs/view/4496089093/"
+   },
+   {
+    "employer": "Motorola Solutions",
+    "id": "4497425104",
+    "location": "Bengaluru",
+    "title": "Software Engineer(Go/Python, AWS/GCP/Azure/ Bigquery,Kubernetes , Docker CI/CD)",
+    "url": "https://www.linkedin.com/jobs/view/4497425104/"
    }
   ],
   "Mastercard": [],
@@ -1937,6 +1958,7 @@
    "4495895489": "2026-11-29T13:15:39+00:00",
    "4495896194": "2026-11-29T13:15:39+00:00",
    "4495933043": "2026-12-02T05:42:42+00:00",
+   "4496089093": "2026-12-09T04:44:20+00:00",
    "4496188036": "2026-12-07T15:05:42+00:00",
    "4496282509": "2026-12-03T07:00:43+00:00",
    "4496320993": "2026-12-01T06:44:50+00:00",
@@ -1951,6 +1973,8 @@
    "4497150188": "2026-12-05T20:21:55+00:00",
    "4497179838": "2026-12-05T20:21:55+00:00",
    "4497304341": "2026-12-05T20:21:55+00:00",
+   "4497414292": "2026-12-09T04:44:20+00:00",
+   "4497425104": "2026-12-09T04:44:20+00:00",
    "4497504683": "2026-12-05T20:21:55+00:00",
    "4497547440": "2026-12-06T13:18:35+00:00",
    "4497560854": "2026-12-06T13:18:35+00:00",
@@ -1964,7 +1988,8 @@
    "4498406704": "2026-12-08T18:09:10+00:00",
    "4498524566": "2026-12-06T13:18:35+00:00",
    "4498537134": "2026-12-06T13:18:35+00:00",
-   "4499234277": "2026-12-08T18:09:10+00:00"
+   "4499234277": "2026-12-08T18:09:10+00:00",
+   "4499412579": "2026-12-09T04:44:20+00:00"
   },
   "Mastercard": {
    "/job/Pune-India/Platform-Engineer-II_R-288632": "2026-09-28T13:45:49+00:00",
