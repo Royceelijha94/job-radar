@@ -73,14 +73,7 @@
   ],
   "Docker": [],
   "Druva": [],
-  "Elastic": [
-   {
-    "id": "8457046",
-    "location": "Australia; India",
-    "title": "Site Reliability Engineer, Platform Infrastructure",
-    "url": "https://jobs.elastic.co/jobs?gh_jid=8457046&gh_jid=8457046"
-   }
-  ],
+  "Elastic": [],
   "Fi Money": [],
   "Fivetran": [],
   "Freshworks": [],
@@ -689,6 +682,34 @@
     "location": "India",
     "title": "DevOps Platform Engineer",
     "url": "https://www.linkedin.com/jobs/view/4497409763/"
+   },
+   {
+    "employer": "Levi Strauss & Co.",
+    "id": "4491186372",
+    "location": "Bengaluru",
+    "title": "Engineer II, Systems Reliability Engineering",
+    "url": "https://www.linkedin.com/jobs/view/4491186372/"
+   },
+   {
+    "employer": "Tata Consultancy Services",
+    "id": "4499338207",
+    "location": "Pune City",
+    "title": "Site Reliability Engineering (SRE)",
+    "url": "https://www.linkedin.com/jobs/view/4499338207/"
+   },
+   {
+    "employer": "Tata Consultancy Services",
+    "id": "4499326678",
+    "location": "Chennai",
+    "title": "Site Reliability Engineering (SRE)",
+    "url": "https://www.linkedin.com/jobs/view/4499326678/"
+   },
+   {
+    "employer": "STAFF, SOFTWARE ENGINEER",
+    "id": "4490460021",
+    "location": "Walmart Global Tech India",
+    "title": "<strong class=\"font-bold\" style=\"font-weight: 600;\">\"Site Reliability\" OR SRE OR DevOps OR \"Platform Engineer\"</strong>",
+    "url": "https://www.linkedin.com/jobs/view/4490460021/"
    }
   ],
   "Mastercard": [],
@@ -1867,6 +1888,7 @@
    "4490351906": "2026-11-14T14:59:00+00:00",
    "4490389589": "2026-11-14T14:59:00+00:00",
    "4490389951": "2026-11-14T14:59:00+00:00",
+   "4490460021": "2026-12-10T10:20:24+00:00",
    "4490587565": "2026-11-14T14:59:00+00:00",
    "4490619082": "2026-11-18T17:11:50+00:00",
    "4490746491": "2026-11-15T09:15:01+00:00",
@@ -1877,6 +1899,7 @@
    "4490949144": "2026-11-18T17:11:50+00:00",
    "4491018058": "2026-11-15T09:15:01+00:00",
    "4491144335": "2026-11-18T17:11:50+00:00",
+   "4491186372": "2026-12-10T10:20:24+00:00",
    "4491491956": "2026-11-19T10:13:30+00:00",
    "4491500606": "2026-11-17T13:13:47+00:00",
    "4491501577": "2026-11-17T13:13:47+00:00",
@@ -1994,6 +2017,8 @@
    "4498537134": "2026-12-06T13:18:35+00:00",
    "4499234277": "2026-12-08T18:09:10+00:00",
    "4499286390": "2026-12-09T20:42:43+00:00",
+   "4499326678": "2026-12-10T10:20:24+00:00",
+   "4499338207": "2026-12-10T10:20:24+00:00",
    "4499412579": "2026-12-09T04:44:20+00:00"
   },
   "Mastercard": {
