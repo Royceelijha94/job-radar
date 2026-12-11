@@ -8,16 +8,10 @@
   "Autodesk": [],
   "Bosch": [
    {
-    "id": "744000165377410",
-    "location": "bangalore, India",
-    "title": "Reliability Engineer _ADAS",
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165377410"
-   },
-   {
-    "id": "744000165178238",
-    "location": "pune, India",
+    "id": "744000166462418",
+    "location": "Bengaluru, India",
     "title": "Reliability Engineer _CV",
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165178238"
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166462418"
    },
    {
     "id": "744000160793069",
@@ -95,48 +89,6 @@
   ],
   "Kong": [],
   "LinkedIn alerts": [
-   {
-    "employer": "Deltek",
-    "id": "4494603834",
-    "location": "India",
-    "title": "Associate Cloud Site Reliability Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4494603834/"
-   },
-   {
-    "employer": "Bright Money",
-    "id": "4494135183",
-    "location": "Bengaluru",
-    "title": "Site Reliability Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4494135183/"
-   },
-   {
-    "employer": "BT Group",
-    "id": "4493016936",
-    "location": "Greater Bengaluru Area",
-    "title": "Site Reliability Engineering Specialist",
-    "url": "https://www.linkedin.com/jobs/view/4493016936/"
-   },
-   {
-    "employer": "JPMorganChase",
-    "id": "4494486370",
-    "location": "Bengaluru",
-    "title": "Site Reliability Engineer II",
-    "url": "https://www.linkedin.com/jobs/view/4494486370/"
-   },
-   {
-    "employer": "JPMorganChase",
-    "id": "4494480827",
-    "location": "Mumbai",
-    "title": "Site Reliability Engineer II",
-    "url": "https://www.linkedin.com/jobs/view/4494480827/"
-   },
-   {
-    "employer": "JPMorganChase",
-    "id": "4494478661",
-    "location": "Bengaluru",
-    "title": "SRE III - VMware VCF",
-    "url": "https://www.linkedin.com/jobs/view/4494478661/"
-   },
    {
     "employer": "American Express",
     "id": "4494900875",
@@ -710,6 +662,20 @@
     "location": "Walmart Global Tech India",
     "title": "<strong class=\"font-bold\" style=\"font-weight: 600;\">\"Site Reliability\" OR SRE OR DevOps OR \"Platform Engineer\"</strong>",
     "url": "https://www.linkedin.com/jobs/view/4490460021/"
+   },
+   {
+    "employer": "EY",
+    "id": "4498380537",
+    "location": "Bengaluru",
+    "title": "Monitoring- Response and AIOps Observability Specialist",
+    "url": "https://www.linkedin.com/jobs/view/4498380537/"
+   },
+   {
+    "employer": "Thinkgrid Labs",
+    "id": "4499347222",
+    "location": "India",
+    "title": "Cloud DevOps Engineer (US Healthcare - Remote from India)",
+    "url": "https://www.linkedin.com/jobs/view/4499347222/"
    }
   ],
   "Mastercard": [],
@@ -820,7 +786,7 @@
    "token": "atlan"
   },
   "Autodesk": {
-   "miss": "2026-12-07T15:05:42+00:00"
+   "miss": "2026-12-11T05:47:33+00:00"
   },
   "BharatPe": {
    "miss": "2026-12-08T18:09:10+00:00"
@@ -868,7 +834,7 @@
    "miss": "2026-12-08T18:09:10+00:00"
   },
   "CrowdStrike": {
-   "miss": "2026-12-07T15:05:42+00:00"
+   "miss": "2026-12-11T05:47:33+00:00"
   },
   "Darwinbox": {
    "miss": "2026-12-08T18:09:10+00:00"
@@ -944,7 +910,7 @@
    "miss": "2026-12-08T18:09:10+00:00"
   },
   "Intel": {
-   "miss": "2026-12-07T15:05:42+00:00"
+   "miss": "2026-12-11T05:47:33+00:00"
   },
   "JFrog": {
    "ats": "greenhouse",
@@ -973,10 +939,10 @@
    "miss": "2026-12-08T18:09:10+00:00"
   },
   "Mastercard": {
-   "miss": "2026-12-07T15:05:42+00:00"
+   "miss": "2026-12-11T05:47:33+00:00"
   },
   "Micron": {
-   "miss": "2026-12-07T15:05:42+00:00"
+   "miss": "2026-12-11T05:47:33+00:00"
   },
   "Mindtickle": {
    "ats": "lever",
@@ -1129,7 +1095,7 @@
    "miss": "2026-12-08T18:09:10+00:00"
   },
   "Workday": {
-   "miss": "2026-12-07T15:05:42+00:00"
+   "miss": "2026-12-11T05:47:33+00:00"
   },
   "Yellow.ai": {
    "miss": "2026-12-08T18:09:10+00:00"
@@ -1283,7 +1249,8 @@
    "744000163412486": "2026-11-24T14:46:33+00:00",
    "744000164718928": "2026-12-02T05:42:42+00:00",
    "744000165178238": "2026-12-04T16:55:34+00:00",
-   "744000165377410": "2026-12-05T10:35:50+00:00"
+   "744000165377410": "2026-12-05T10:35:50+00:00",
+   "744000166462418": "2026-12-11T05:47:33+00:00"
   },
   "Bybit": {},
   "CRED": {},
@@ -2012,6 +1979,7 @@
    "4497861034": "2026-12-04T06:49:42+00:00",
    "4498205168": "2026-12-05T10:35:50+00:00",
    "4498208680": "2026-12-05T10:35:50+00:00",
+   "4498380537": "2026-12-11T05:47:33+00:00",
    "4498406704": "2026-12-08T18:09:10+00:00",
    "4498524566": "2026-12-06T13:18:35+00:00",
    "4498537134": "2026-12-06T13:18:35+00:00",
@@ -2019,6 +1987,7 @@
    "4499286390": "2026-12-09T20:42:43+00:00",
    "4499326678": "2026-12-10T10:20:24+00:00",
    "4499338207": "2026-12-10T10:20:24+00:00",
+   "4499347222": "2026-12-11T05:47:33+00:00",
    "4499412579": "2026-12-09T04:44:20+00:00"
   },
   "Mastercard": {
