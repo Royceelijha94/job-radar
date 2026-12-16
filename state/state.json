@@ -8,6 +8,12 @@
   "Autodesk": [],
   "Bosch": [
    {
+    "id": "744000167359649",
+    "location": "coimbatore, India",
+    "title": "AWS DevOps Support for BHC APAC - HC",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167359649"
+   },
+   {
     "id": "744000167116495",
     "location": "bangalore, India",
     "title": "[BD] DevOps / Platform Engineer",
@@ -114,30 +120,16 @@
   "Hevo Data": [],
   "InMobi": [],
   "Intel": [],
-  "JFrog": [],
+  "JFrog": [
+   {
+    "id": "8420240",
+    "location": "Bengaluru",
+    "title": "DevOps Engineer",
+    "url": "https://join.jfrog.com/job/?job=8420240&gh_jid=8420240"
+   }
+  ],
   "Kong": [],
   "LinkedIn alerts": [
-   {
-    "employer": "Brillio",
-    "id": "4495933043",
-    "location": "Bengaluru",
-    "title": "AWS SRE Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4495933043/"
-   },
-   {
-    "employer": "Gilead Sciences",
-    "id": "4495695750",
-    "location": "Bengaluru",
-    "title": "Cloud Engineer-Dev Secops",
-    "url": "https://www.linkedin.com/jobs/view/4495695750/"
-   },
-   {
-    "employer": "PhonePe",
-    "id": "4494504847",
-    "location": "Bengaluru",
-    "title": "Site Reliability Engineer (4 to 8 Years) - Azure",
-    "url": "https://www.linkedin.com/jobs/view/4494504847/"
-   },
    {
     "employer": "Synechron",
     "id": "4496282509",
@@ -669,6 +661,41 @@
     "location": "Gurugram",
     "title": "DevOps Engineer",
     "url": "https://www.linkedin.com/jobs/view/4500911902/"
+   },
+   {
+    "employer": "American Express",
+    "id": "4501225607",
+    "location": "Bengaluru",
+    "title": "Infrastructure Engineer III",
+    "url": "https://www.linkedin.com/jobs/view/4501225607/"
+   },
+   {
+    "employer": "Indiacharts",
+    "id": "4501461289",
+    "location": "Bengaluru",
+    "title": "DevOps Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4501461289/"
+   },
+   {
+    "employer": "eBay",
+    "id": "4500354162",
+    "location": "Bengaluru",
+    "title": "Site Reliability Engineer 3",
+    "url": "https://www.linkedin.com/jobs/view/4500354162/"
+   },
+   {
+    "employer": "eBay",
+    "id": "4500351228",
+    "location": "Bengaluru",
+    "title": "Software Engineer - Cloud SRE",
+    "url": "https://www.linkedin.com/jobs/view/4500351228/"
+   },
+   {
+    "employer": "Klique",
+    "id": "4502226500",
+    "location": "India",
+    "title": "DevOps Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4502226500/"
    }
   ],
   "Mastercard": [],
@@ -709,14 +736,7 @@
   "Red Hat": [],
   "Redis": [],
   "Rubrik": [],
-  "Salesforce": [
-   {
-    "id": "/job/India---Hyderabad/Software-Engineering-MTS_JR338172-1",
-    "location": "India - Hyderabad, India - Bangalore",
-    "title": "Software Engineering, SMTS/MTS (Backend + Kubernetes/Docker/Helm)",
-    "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Software-Engineering-MTS_JR338172-1"
-   }
-  ],
+  "Salesforce": [],
   "Samsara": [],
   "ServiceNow": [],
   "Snowflake": [],
@@ -1264,7 +1284,8 @@
    "744000167095240": "2026-12-15T11:22:17+00:00",
    "744000167095418": "2026-12-15T11:22:17+00:00",
    "744000167095498": "2026-12-15T11:22:17+00:00",
-   "744000167116495": "2026-12-15T11:22:17+00:00"
+   "744000167116495": "2026-12-15T11:22:17+00:00",
+   "744000167359649": "2026-12-16T05:52:52+00:00"
   },
   "Bybit": {},
   "CRED": {},
@@ -2020,13 +2041,18 @@
    "4499958722": "2026-12-15T11:22:17+00:00",
    "4500121682": "2026-12-12T14:42:29+00:00",
    "4500122680": "2026-12-12T14:42:29+00:00",
+   "4500351228": "2026-12-16T05:52:52+00:00",
+   "4500354162": "2026-12-16T05:52:52+00:00",
    "4500571589": "2026-12-14T13:54:38+00:00",
    "4500900935": "2026-12-14T13:54:38+00:00",
    "4500911902": "2026-12-15T11:22:17+00:00",
    "4500942049": "2026-12-15T11:22:17+00:00",
+   "4501225607": "2026-12-16T05:52:52+00:00",
    "4501311709": "2026-12-12T14:42:29+00:00",
    "4501347350": "2026-12-13T06:22:43+00:00",
-   "4501390403": "2026-12-13T06:22:43+00:00"
+   "4501390403": "2026-12-13T06:22:43+00:00",
+   "4501461289": "2026-12-16T05:52:52+00:00",
+   "4502226500": "2026-12-16T05:52:52+00:00"
   },
   "Mastercard": {
    "/job/Pune-India/Platform-Engineer-II_R-288632": "2026-09-28T13:45:49+00:00",
