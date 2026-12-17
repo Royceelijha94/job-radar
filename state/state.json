@@ -710,6 +710,20 @@
     "location": "Bengaluru",
     "title": "Infrastructure Engineer III - Proxy, Firewall and Load balancer",
     "url": "https://www.linkedin.com/jobs/view/4502619125/"
+   },
+   {
+    "employer": "Cisco",
+    "id": "4501755487",
+    "location": "Bengaluru",
+    "title": "Cloud Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4501755487/"
+   },
+   {
+    "employer": "Cisco",
+    "id": "4502711907",
+    "location": "Greater Hyderabad Area",
+    "title": "Cloud Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4502711907/"
    }
   ],
   "Mastercard": [],
@@ -741,12 +755,6 @@
     "location": "BENGALURU, KARNATAKA, India, HYDERABAD, TELANGANA, India",
     "title": "Core Infrastructure Engineer 2",
     "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/348486"
-   },
-   {
-    "id": "353999",
-    "location": "BENGALURU, KARNATAKA, India",
-    "title": "Core Infrastructure Engineer 2",
-    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353999"
    }
   ],
   "PagerDuty": [],
@@ -756,17 +764,17 @@
   "Red Hat": [],
   "Redis": [],
   "Rubrik": [],
-  "Salesforce": [],
-  "Samsara": [],
-  "ServiceNow": [],
-  "Snowflake": [
+  "Salesforce": [
    {
-    "id": "41d2a8ca-5bcc-4e83-9076-f5cf7473da67",
-    "location": "IN-Pune",
-    "title": "Cloud DevOps Engineer",
-    "url": "https://jobs.ashbyhq.com/snowflake/41d2a8ca-5bcc-4e83-9076-f5cf7473da67"
+    "id": "/job/India---Hyderabad/Software-Engineering-MTS_JR338172-1",
+    "location": "India - Hyderabad, India - Bangalore",
+    "title": "Software Engineering, SMTS/MTS (Backend + Kubernetes/Docker/Helm)",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Software-Engineering-MTS_JR338172-1"
    }
   ],
+  "Samsara": [],
+  "ServiceNow": [],
+  "Snowflake": [],
   "Snyk": [],
   "Stripe": [],
   "Sumo Logic": [],
@@ -2080,8 +2088,10 @@
    "4501347350": "2026-12-13T06:22:43+00:00",
    "4501390403": "2026-12-13T06:22:43+00:00",
    "4501461289": "2026-12-16T05:52:52+00:00",
+   "4501755487": "2026-12-17T05:41:49+00:00",
    "4502226500": "2026-12-16T05:52:52+00:00",
-   "4502619125": "2026-12-16T17:04:11+00:00"
+   "4502619125": "2026-12-16T17:04:11+00:00",
+   "4502711907": "2026-12-17T05:41:49+00:00"
   },
   "Mastercard": {
    "/job/Pune-India/Platform-Engineer-II_R-288632": "2026-09-28T13:45:49+00:00",
