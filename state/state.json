@@ -131,69 +131,6 @@
   "Kong": [],
   "LinkedIn alerts": [
    {
-    "employer": "Synechron",
-    "id": "4496282509",
-    "location": "Gurugram",
-    "title": "Site Reliability Engineer (SRE)",
-    "url": "https://www.linkedin.com/jobs/view/4496282509/"
-   },
-   {
-    "employer": "(IND) Distinguished, Software Engineer",
-    "id": "4494558767",
-    "location": "Walmart Global Tech India",
-    "title": "<strong class=\"font-bold\" style=\"font-weight: 600;\">\"Site Reliability\" OR SRE OR DevOps OR \"Platform Engineer\"</strong>",
-    "url": "https://www.linkedin.com/jobs/view/4494558767/"
-   },
-   {
-    "employer": "Siemens Healthineers",
-    "id": "4495183341",
-    "location": "Bengaluru",
-    "title": "DevOps Engineer – Agentic Engineering",
-    "url": "https://www.linkedin.com/jobs/view/4495183341/"
-   },
-   {
-    "employer": "CGI",
-    "id": "4496782263",
-    "location": "Bengaluru",
-    "title": "Site Reliability Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4496782263/"
-   },
-   {
-    "employer": "Levi Strauss & Co.",
-    "id": "4497626139",
-    "location": "Bengaluru",
-    "title": "Engineer II, Systems Reliability Engineering",
-    "url": "https://www.linkedin.com/jobs/view/4497626139/"
-   },
-   {
-    "employer": "Litmus7",
-    "id": "4496748065",
-    "location": "Bengaluru",
-    "title": "SRE Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4496748065/"
-   },
-   {
-    "employer": "ArqAI Labs",
-    "id": "4494859995",
-    "location": "India",
-    "title": "Cloud Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4494859995/"
-   },
-   {
-    "employer": "JPMorganChase",
-    "id": "4496772717",
-    "location": "Bengaluru",
-    "title": "Software Engineer III-Docker/ECS/Kubernetes",
-    "url": "https://www.linkedin.com/jobs/view/4496772717/"
-   },
-   {
-    "employer": "STAFF, SOFTWARE ENGINEER",
-    "id": "4494878995",
-    "location": "Walmart Global Tech India",
-    "title": "<strong class=\"font-bold\" style=\"font-weight: 600;\">\"Site Reliability\" OR SRE OR DevOps OR \"Platform Engineer\"</strong>",
-    "url": "https://www.linkedin.com/jobs/view/4494878995/"
-   },
-   {
     "employer": "JPMorganChase",
     "id": "4497861034",
     "location": "Bengaluru",
@@ -724,6 +661,83 @@
     "location": "Greater Hyderabad Area",
     "title": "Cloud Engineer",
     "url": "https://www.linkedin.com/jobs/view/4502711907/"
+   },
+   {
+    "employer": "Adecco",
+    "id": "4503059012",
+    "location": "Bengaluru",
+    "title": "DevOps Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4503059012/"
+   },
+   {
+    "employer": "HP",
+    "id": "4502642858",
+    "location": "Bengaluru",
+    "title": "Cloud Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4502642858/"
+   },
+   {
+    "employer": "Tredence Inc.",
+    "id": "4502692424",
+    "location": "Bengaluru",
+    "title": "DevOps/ Cloud Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4502692424/"
+   },
+   {
+    "employer": "IBM",
+    "id": "4500708481",
+    "location": "Bengaluru",
+    "title": "DevOps Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4500708481/"
+   },
+   {
+    "employer": "Mactores",
+    "id": "4501152186",
+    "location": "Bengaluru",
+    "title": "DevOps Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4501152186/"
+   },
+   {
+    "employer": "Lean IT Inc.",
+    "id": "4501139827",
+    "location": "India",
+    "title": "Kubernetes Devops Engineer (3+ years experience)",
+    "url": "https://www.linkedin.com/jobs/view/4501139827/"
+   },
+   {
+    "employer": "Barclays",
+    "id": "4500748395",
+    "location": "Chennai",
+    "title": "DevOps Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4500748395/"
+   },
+   {
+    "employer": "Barclays",
+    "id": "4500749400",
+    "location": "Chennai",
+    "title": "DevOps Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4500749400/"
+   },
+   {
+    "employer": "JPMorganChase",
+    "id": "4502716448",
+    "location": "Hyderabad",
+    "title": "Infrastructure Engineer III- Storage & Automation",
+    "url": "https://www.linkedin.com/jobs/view/4502716448/"
+   },
+   {
+    "employer": "Sonata Software",
+    "id": "4501897167",
+    "location": "India",
+    "title": "SRE OPS",
+    "url": "https://www.linkedin.com/jobs/view/4501897167/"
+   },
+   {
+    "employer": "TTEC Digital",
+    "id": "4478377601",
+    "location": "Hyderabad",
+    "title": "Site Reliability Engineer (SRE)",
+    "url": "https://www.linkedin.com/jobs/view/4478377601/"
    }
   ],
   "Mastercard": [],
@@ -760,18 +774,18 @@
   "PagerDuty": [],
   "Paytm": [],
   "Percona": [],
-  "Pure Storage": [],
+  "Pure Storage": [
+   {
+    "id": "8476128",
+    "location": "Bangalore, India",
+    "title": "Devops Engineer",
+    "url": "https://job-boards.greenhouse.io/purestorage/jobs/8476128"
+   }
+  ],
   "Red Hat": [],
   "Redis": [],
   "Rubrik": [],
-  "Salesforce": [
-   {
-    "id": "/job/India---Hyderabad/Software-Engineering-MTS_JR338172-1",
-    "location": "India - Hyderabad, India - Bangalore",
-    "title": "Software Engineering, SMTS/MTS (Backend + Kubernetes/Docker/Helm)",
-    "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Software-Engineering-MTS_JR338172-1"
-   }
-  ],
+  "Salesforce": [],
   "Samsara": [],
   "ServiceNow": [],
   "Snowflake": [],
@@ -1719,6 +1733,7 @@
    "4478269741": "2026-10-21T07:31:00+00:00",
    "4478274760": "2026-11-11T17:51:17+00:00",
    "4478278132": "2026-10-20T04:41:48+00:00",
+   "4478377601": "2026-12-17T12:52:52+00:00",
    "4478378803": "2026-10-13T06:42:38+00:00",
    "4478441794": "2026-10-16T07:05:11+00:00",
    "4478444487": "2026-11-06T12:00:33+00:00",
@@ -2080,18 +2095,28 @@
    "4500351228": "2026-12-16T05:52:52+00:00",
    "4500354162": "2026-12-16T05:52:52+00:00",
    "4500571589": "2026-12-14T13:54:38+00:00",
+   "4500708481": "2026-12-17T12:52:52+00:00",
+   "4500748395": "2026-12-17T12:52:52+00:00",
+   "4500749400": "2026-12-17T12:52:52+00:00",
    "4500900935": "2026-12-14T13:54:38+00:00",
    "4500911902": "2026-12-15T11:22:17+00:00",
    "4500942049": "2026-12-15T11:22:17+00:00",
+   "4501139827": "2026-12-17T12:52:52+00:00",
+   "4501152186": "2026-12-17T12:52:52+00:00",
    "4501225607": "2026-12-16T05:52:52+00:00",
    "4501311709": "2026-12-12T14:42:29+00:00",
    "4501347350": "2026-12-13T06:22:43+00:00",
    "4501390403": "2026-12-13T06:22:43+00:00",
    "4501461289": "2026-12-16T05:52:52+00:00",
    "4501755487": "2026-12-17T05:41:49+00:00",
+   "4501897167": "2026-12-17T12:52:52+00:00",
    "4502226500": "2026-12-16T05:52:52+00:00",
    "4502619125": "2026-12-16T17:04:11+00:00",
-   "4502711907": "2026-12-17T05:41:49+00:00"
+   "4502642858": "2026-12-17T12:52:52+00:00",
+   "4502692424": "2026-12-17T12:52:52+00:00",
+   "4502711907": "2026-12-17T05:41:49+00:00",
+   "4502716448": "2026-12-17T12:52:52+00:00",
+   "4503059012": "2026-12-17T12:52:52+00:00"
   },
   "Mastercard": {
    "/job/Pune-India/Platform-Engineer-II_R-288632": "2026-09-28T13:45:49+00:00",
@@ -2141,7 +2166,9 @@
   "PagerDuty": {},
   "Paytm": {},
   "Percona": {},
-  "Pure Storage": {},
+  "Pure Storage": {
+   "8476128": "2026-12-17T12:52:52+00:00"
+  },
   "Red Hat": {},
   "Redis": {
    "ff937e95-aa8e-4f41-a8a1-11da9de029c8": "2026-11-06T12:00:33+00:00"
