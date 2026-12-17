@@ -117,7 +117,14 @@
   "Glean": [],
   "Grafana Labs": [],
   "Harness": [],
-  "Hevo Data": [],
+  "Hevo Data": [
+   {
+    "id": "3d380ee9-dc7e-4b84-ab18-6558eafd3f45",
+    "location": "Bangalore, India",
+    "title": "Platform Engineer III",
+    "url": "https://jobs.lever.co/hevodata/3d380ee9-dc7e-4b84-ab18-6558eafd3f45"
+   }
+  ],
   "InMobi": [],
   "Intel": [],
   "JFrog": [
@@ -862,7 +869,7 @@
    "token": "atlan"
   },
   "Autodesk": {
-   "miss": "2026-12-14T13:54:38+00:00"
+   "miss": "2026-12-17T18:58:22+00:00"
   },
   "BharatPe": {
    "miss": "2026-12-15T11:22:17+00:00"
@@ -910,7 +917,7 @@
    "miss": "2026-12-15T11:22:17+00:00"
   },
   "CrowdStrike": {
-   "miss": "2026-12-14T13:54:38+00:00"
+   "miss": "2026-12-17T18:58:22+00:00"
   },
   "Darwinbox": {
    "miss": "2026-12-15T11:22:17+00:00"
@@ -986,7 +993,7 @@
    "miss": "2026-12-15T11:22:17+00:00"
   },
   "Intel": {
-   "miss": "2026-12-14T13:54:38+00:00"
+   "miss": "2026-12-17T18:58:22+00:00"
   },
   "JFrog": {
    "ats": "greenhouse",
@@ -1015,10 +1022,10 @@
    "miss": "2026-12-15T11:22:17+00:00"
   },
   "Mastercard": {
-   "miss": "2026-12-14T13:54:38+00:00"
+   "miss": "2026-12-17T18:58:22+00:00"
   },
   "Micron": {
-   "miss": "2026-12-14T13:54:38+00:00"
+   "miss": "2026-12-17T18:58:22+00:00"
   },
   "Mindtickle": {
    "ats": "lever",
@@ -1171,7 +1178,7 @@
    "miss": "2026-12-15T11:22:17+00:00"
   },
   "Workday": {
-   "miss": "2026-12-14T13:54:38+00:00"
+   "miss": "2026-12-17T18:58:22+00:00"
   },
   "Yellow.ai": {
    "miss": "2026-12-15T11:22:17+00:00"
@@ -1378,7 +1385,9 @@
   "Glean": {},
   "Grafana Labs": {},
   "Harness": {},
-  "Hevo Data": {},
+  "Hevo Data": {
+   "3d380ee9-dc7e-4b84-ab18-6558eafd3f45": "2026-12-17T18:58:22+00:00"
+  },
   "InMobi": {},
   "Intel": {
    "/job/India-Bangalore/Product-Quality-and-Reliability-Engineer_JR0288827": "2026-11-02T15:39:30+00:00"
