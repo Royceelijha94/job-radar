@@ -138,20 +138,6 @@
   "Kong": [],
   "LinkedIn alerts": [
    {
-    "employer": "Cisco",
-    "id": "4498208680",
-    "location": "Bengaluru",
-    "title": "Cloud Engineer - 5+yrs - SRE, Cloud Operations, DevOps / Platform Engineering",
-    "url": "https://www.linkedin.com/jobs/view/4498208680/"
-   },
-   {
-    "employer": "JPMorganChase",
-    "id": "4498205168",
-    "location": "Bengaluru",
-    "title": "Infrastructure Engineer III-  F5 Load balancing",
-    "url": "https://www.linkedin.com/jobs/view/4498205168/"
-   },
-   {
     "employer": "Virima",
     "id": "4497504683",
     "location": "Bengaluru",
@@ -794,6 +780,48 @@
     "location": "Bengaluru",
     "title": "Site Reliability Engineer II",
     "url": "https://www.linkedin.com/jobs/view/4503977066/"
+   },
+   {
+    "employer": "Cyient",
+    "id": "4493865600",
+    "location": "Bengaluru",
+    "title": "Devops Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4493865600/"
+   },
+   {
+    "employer": "Cisco",
+    "id": "4503937574",
+    "location": "Bengaluru",
+    "title": "DevOps Infrastructure Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4503937574/"
+   },
+   {
+    "employer": "LSEG",
+    "id": "4502929470",
+    "location": "Bengaluru",
+    "title": "Site Reliability Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4502929470/"
+   },
+   {
+    "employer": "EDB",
+    "id": "4504100348",
+    "location": "India",
+    "title": "IT Infrastructure Engineer II",
+    "url": "https://www.linkedin.com/jobs/view/4504100348/"
+   },
+   {
+    "employer": "Citi",
+    "id": "4502966314",
+    "location": "Chennai",
+    "title": "DevOps Analyst - Assistant Vice President",
+    "url": "https://www.linkedin.com/jobs/view/4502966314/"
+   },
+   {
+    "employer": "Sandisk",
+    "id": "4504181403",
+    "location": "Bengaluru",
+    "title": "Devops Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4504181403/"
    }
   ],
   "Mastercard": [],
@@ -2067,6 +2095,7 @@
    "4493762225": "2026-11-24T14:46:33+00:00",
    "4493839670": "2026-12-01T06:44:50+00:00",
    "4493844234": "2026-12-01T06:44:50+00:00",
+   "4493865600": "2026-12-19T11:54:30+00:00",
    "4493878630": "2026-11-28T12:54:11+00:00",
    "4493881268": "2026-11-28T12:54:11+00:00",
    "4493883503": "2026-11-29T13:15:39+00:00",
@@ -2188,9 +2217,14 @@
    "4502692424": "2026-12-17T12:52:52+00:00",
    "4502711907": "2026-12-17T05:41:49+00:00",
    "4502716448": "2026-12-17T12:52:52+00:00",
+   "4502929470": "2026-12-19T11:54:30+00:00",
+   "4502966314": "2026-12-19T11:54:30+00:00",
    "4503059012": "2026-12-17T12:52:52+00:00",
    "4503475476": "2026-12-18T12:32:28+00:00",
-   "4503977066": "2026-12-19T04:59:08+00:00"
+   "4503937574": "2026-12-19T11:54:30+00:00",
+   "4503977066": "2026-12-19T04:59:08+00:00",
+   "4504100348": "2026-12-19T11:54:30+00:00",
+   "4504181403": "2026-12-19T11:54:30+00:00"
   },
   "Mastercard": {
    "/job/Pune-India/Platform-Engineer-II_R-288632": "2026-09-28T13:45:49+00:00",
