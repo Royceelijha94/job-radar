@@ -138,69 +138,6 @@
   "Kong": [],
   "LinkedIn alerts": [
    {
-    "employer": "Virima",
-    "id": "4497504683",
-    "location": "Bengaluru",
-    "title": "DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4497504683/"
-   },
-   {
-    "employer": "Miratech",
-    "id": "4495794396",
-    "location": "Bengaluru",
-    "title": "DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4495794396/"
-   },
-   {
-    "employer": "Insight Global",
-    "id": "4497304341",
-    "location": "India",
-    "title": "Site Reliability Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4497304341/"
-   },
-   {
-    "employer": "Data Eminence",
-    "id": "4497179838",
-    "location": "India",
-    "title": "Cloud Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4497179838/"
-   },
-   {
-    "employer": "Shogo AI",
-    "id": "4495423234",
-    "location": "Bengaluru",
-    "title": "Devops - SRE Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4495423234/"
-   },
-   {
-    "employer": "ME",
-    "id": "4495768858",
-    "location": "Bengaluru",
-    "title": "Site Reliability Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4495768858/"
-   },
-   {
-    "employer": "eBay",
-    "id": "4488509448",
-    "location": "Bengaluru",
-    "title": "Software Engineer - Cloud SRE",
-    "url": "https://www.linkedin.com/jobs/view/4488509448/"
-   },
-   {
-    "employer": "Deloitte",
-    "id": "4497150188",
-    "location": "Hyderabad",
-    "title": "Applied AI SRE Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4497150188/"
-   },
-   {
-    "employer": "Enterprise Bot",
-    "id": "4495790308",
-    "location": "Bengaluru",
-    "title": "DevOps Engineer - Kubernetes (2-3 Years Experience)",
-    "url": "https://www.linkedin.com/jobs/view/4495790308/"
-   },
-   {
     "employer": "STAFF, SOFTWARE ENGINEER",
     "id": "4488935497",
     "location": "Walmart Global Tech India",
@@ -844,7 +781,14 @@
    }
   ],
   "New Relic": [],
-  "Nvidia": [],
+  "Nvidia": [
+   {
+    "id": "/job/Ukraine-Kyiv/DevOps-Engineer_JR2020684",
+    "location": "2 Locations",
+    "title": "DevOps Engineer",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Ukraine-Kyiv/DevOps-Engineer_JR2020684"
+   }
+  ],
   "Observe.AI": [],
   "Okta": [],
   "Oracle (OCI)": [
@@ -2247,7 +2191,8 @@
   },
   "New Relic": {},
   "Nvidia": {
-   "/job/US-CA-Santa-Clara/Senior-Software-Engineer--DGX-Cloud-Production-Engineering_JR2023609": "2026-09-23T21:09:51+00:00"
+   "/job/US-CA-Santa-Clara/Senior-Software-Engineer--DGX-Cloud-Production-Engineering_JR2023609": "2026-09-23T21:09:51+00:00",
+   "/job/Ukraine-Kyiv/DevOps-Engineer_JR2020684": "2026-12-19T21:11:33+00:00"
   },
   "Observe.AI": {},
   "Okta": {
