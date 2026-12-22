@@ -14,12 +14,6 @@
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168222449"
    },
    {
-    "id": "744000166462418",
-    "location": "Bengaluru, India",
-    "title": "Reliability Engineer _CV",
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166462418"
-   },
-   {
     "id": "744000167094298",
     "location": "bangalore, India",
     "title": "Devops - CI/CD Engineer",
@@ -758,6 +752,27 @@
     "location": "Bengaluru",
     "title": "Junior DevOps Engineer",
     "url": "https://www.linkedin.com/jobs/view/4504838202/"
+   },
+   {
+    "employer": "Black Duck",
+    "id": "4503638955",
+    "location": "Bengaluru",
+    "title": "SRE 3 / ProdOps 3",
+    "url": "https://www.linkedin.com/jobs/view/4503638955/"
+   },
+   {
+    "employer": "TriluxTech",
+    "id": "4502898721",
+    "location": "India",
+    "title": "Kubernetes Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4502898721/"
+   },
+   {
+    "employer": "The Product Highway",
+    "id": "4504310848",
+    "location": "Bengaluru",
+    "title": "Site Reliability Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4504310848/"
    }
   ],
   "Mastercard": [],
@@ -771,14 +786,7 @@
   ],
   "Micron": [],
   "Mindtickle": [],
-  "MongoDB": [
-   {
-    "id": "8184637",
-    "location": "Bengaluru",
-    "title": "Cloud Operations Engineer",
-    "url": "https://www.mongodb.com/careers/job/?gh_jid=8184637"
-   }
-  ],
+  "MongoDB": [],
   "New Relic": [],
   "Nvidia": [
    {
@@ -2175,17 +2183,20 @@
    "4502711907": "2026-12-17T05:41:49+00:00",
    "4502716448": "2026-12-17T12:52:52+00:00",
    "4502854167": "2026-12-22T06:36:35+00:00",
+   "4502898721": "2026-12-22T15:49:17+00:00",
    "4502929470": "2026-12-19T11:54:30+00:00",
    "4502966314": "2026-12-19T11:54:30+00:00",
    "4503059012": "2026-12-17T12:52:52+00:00",
    "4503383866": "2026-12-21T14:58:24+00:00",
    "4503389711": "2026-12-21T14:58:24+00:00",
    "4503475476": "2026-12-18T12:32:28+00:00",
+   "4503638955": "2026-12-22T15:49:17+00:00",
    "4503937574": "2026-12-19T11:54:30+00:00",
    "4503977066": "2026-12-19T04:59:08+00:00",
    "4504100348": "2026-12-19T11:54:30+00:00",
    "4504181403": "2026-12-19T11:54:30+00:00",
    "4504301650": "2026-12-20T07:58:12+00:00",
+   "4504310848": "2026-12-22T15:49:17+00:00",
    "4504365385": "2026-12-20T07:58:12+00:00",
    "4504369224": "2026-12-20T07:58:12+00:00",
    "4504509973": "2026-12-21T05:24:15+00:00",
@@ -2207,8 +2218,7 @@
   "Mindtickle": {},
   "MongoDB": {
    "8051379": "2026-09-23T21:15:40+00:00",
-   "8071475": "2026-09-23T21:15:40+00:00",
-   "8184637": null
+   "8071475": "2026-09-23T21:15:40+00:00"
   },
   "New Relic": {},
   "Nvidia": {
