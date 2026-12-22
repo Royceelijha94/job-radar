@@ -20,36 +20,6 @@
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166462418"
    },
    {
-    "id": "744000167095498",
-    "location": "coimbatore, India",
-    "title": "Devops - CI/CD Engineer",
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167095498"
-   },
-   {
-    "id": "744000167095418",
-    "location": "coimbatore, India",
-    "title": "Devops - CI/CD Engineer",
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167095418"
-   },
-   {
-    "id": "744000167095240",
-    "location": "bangalore, India",
-    "title": "Devops - CI/CD Engineer",
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167095240"
-   },
-   {
-    "id": "744000167094478",
-    "location": "bengaluru, India",
-    "title": "Devops - CI/CD Engineer",
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167094478"
-   },
-   {
-    "id": "744000167093763",
-    "location": "bengaluru, India",
-    "title": "Devops - CI/CD Engineer",
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167093763"
-   },
-   {
     "id": "744000167094298",
     "location": "bangalore, India",
     "title": "Devops - CI/CD Engineer",
@@ -767,6 +737,27 @@
     "location": "Bengaluru East",
     "title": "Devops Engineer",
     "url": "https://www.linkedin.com/jobs/view/4503383866/"
+   },
+   {
+    "employer": "Coforge",
+    "id": "4502854167",
+    "location": "Bengaluru",
+    "title": "SRE Engineer - Night Shift.",
+    "url": "https://www.linkedin.com/jobs/view/4502854167/"
+   },
+   {
+    "employer": "Rapido",
+    "id": "4500961194",
+    "location": "Bengaluru",
+    "title": "DevOps Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4500961194/"
+   },
+   {
+    "employer": "Saarthi",
+    "id": "4504838202",
+    "location": "Bengaluru",
+    "title": "Junior DevOps Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4504838202/"
    }
   ],
   "Mastercard": [],
@@ -2160,6 +2151,7 @@
    "4500900935": "2026-12-14T13:54:38+00:00",
    "4500911902": "2026-12-15T11:22:17+00:00",
    "4500942049": "2026-12-15T11:22:17+00:00",
+   "4500961194": "2026-12-22T06:36:35+00:00",
    "4501139827": "2026-12-17T12:52:52+00:00",
    "4501152186": "2026-12-17T12:52:52+00:00",
    "4501225607": "2026-12-16T05:52:52+00:00",
@@ -2182,6 +2174,7 @@
    "4502692424": "2026-12-17T12:52:52+00:00",
    "4502711907": "2026-12-17T05:41:49+00:00",
    "4502716448": "2026-12-17T12:52:52+00:00",
+   "4502854167": "2026-12-22T06:36:35+00:00",
    "4502929470": "2026-12-19T11:54:30+00:00",
    "4502966314": "2026-12-19T11:54:30+00:00",
    "4503059012": "2026-12-17T12:52:52+00:00",
@@ -2195,7 +2188,8 @@
    "4504301650": "2026-12-20T07:58:12+00:00",
    "4504365385": "2026-12-20T07:58:12+00:00",
    "4504369224": "2026-12-20T07:58:12+00:00",
-   "4504509973": "2026-12-21T05:24:15+00:00"
+   "4504509973": "2026-12-21T05:24:15+00:00",
+   "4504838202": "2026-12-22T06:36:35+00:00"
   },
   "Mastercard": {
    "/job/Pune-India/Platform-Engineer-II_R-288632": "2026-09-28T13:45:49+00:00",
