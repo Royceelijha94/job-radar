@@ -96,41 +96,6 @@
   "Kong": [],
   "LinkedIn alerts": [
    {
-    "employer": "IG Group",
-    "id": "4496457252",
-    "location": "Bengaluru",
-    "title": "Infrastructure Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4496457252/"
-   },
-   {
-    "employer": "7-Eleven Global Solution Center – India",
-    "id": "4496440197",
-    "location": "Bengaluru",
-    "title": "Platform Engineer I",
-    "url": "https://www.linkedin.com/jobs/view/4496440197/"
-   },
-   {
-    "employer": "Wabtec Corporation",
-    "id": "4499234277",
-    "location": "Bengaluru",
-    "title": "DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4499234277/"
-   },
-   {
-    "employer": "7-Eleven Global Solution Center – India",
-    "id": "4496431517",
-    "location": "Bengaluru",
-    "title": "Platform Engineer II",
-    "url": "https://www.linkedin.com/jobs/view/4496431517/"
-   },
-   {
-    "employer": "Clevanoo LLC",
-    "id": "4498406704",
-    "location": "Pune City",
-    "title": "DevOps Engineer I – AWS & AI",
-    "url": "https://www.linkedin.com/jobs/view/4498406704/"
-   },
-   {
     "employer": "Deutsche Bank",
     "id": "4499412579",
     "location": "Pune Division",
@@ -804,6 +769,12 @@
     "location": "BENGALURU, KARNATAKA, India, HYDERABAD, TELANGANA, India",
     "title": "Core Infrastructure Engineer 2",
     "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/348486"
+   },
+   {
+    "id": "349631",
+    "location": "BENGALURU, KARNATAKA, India",
+    "title": "Core Infrastructure Engineer 2",
+    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/349631"
    },
    {
     "id": "354715",
@@ -2244,6 +2215,7 @@
    "348861": "2026-10-28T19:30:11+00:00",
    "349596": "2026-11-04T21:50:05+00:00",
    "349622": "2026-11-17T13:13:47+00:00",
+   "349631": "2026-12-22T21:25:18+00:00",
    "350201": "2026-11-10T20:47:11+00:00",
    "353999": "2026-12-16T23:58:37+00:00",
    "354458": "2026-12-17T23:35:08+00:00",
