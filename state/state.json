@@ -14,12 +14,6 @@
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168222449"
    },
    {
-    "id": "744000167094298",
-    "location": "bangalore, India",
-    "title": "Devops - CI/CD Engineer",
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167094298"
-   },
-   {
     "id": "744000160793069",
     "location": "bengaluru, India",
     "title": "DevOps/MLOps Specialist",
@@ -95,34 +89,6 @@
   ],
   "Kong": [],
   "LinkedIn alerts": [
-   {
-    "employer": "Deutsche Bank",
-    "id": "4499412579",
-    "location": "Pune Division",
-    "title": "Tooling & Automation Site Reliability Engineering (SRE), AVP",
-    "url": "https://www.linkedin.com/jobs/view/4499412579/"
-   },
-   {
-    "employer": "Apple",
-    "id": "4497414292",
-    "location": "Bengaluru",
-    "title": "DevOps Engineer, Retail Engineering",
-    "url": "https://www.linkedin.com/jobs/view/4497414292/"
-   },
-   {
-    "employer": "Caterpillar Inc.",
-    "id": "4496089093",
-    "location": "Bengaluru East",
-    "title": "IT Analyst Applications (AWS Cloud Engineer )",
-    "url": "https://www.linkedin.com/jobs/view/4496089093/"
-   },
-   {
-    "employer": "Motorola Solutions",
-    "id": "4497425104",
-    "location": "Bengaluru",
-    "title": "Software Engineer(Go/Python, AWS/GCP/Azure/ Bigquery,Kubernetes , Docker CI/CD)",
-    "url": "https://www.linkedin.com/jobs/view/4497425104/"
-   },
    {
     "employer": "Trovex.ai",
     "id": "4496844061",
@@ -738,6 +704,48 @@
     "location": "Bengaluru",
     "title": "Site Reliability Engineer",
     "url": "https://www.linkedin.com/jobs/view/4504310848/"
+   },
+   {
+    "employer": "HDFC Bank",
+    "id": "4503180866",
+    "location": "Bengaluru",
+    "title": "Observability Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4503180866/"
+   },
+   {
+    "employer": "Hunar.AI",
+    "id": "4504422743",
+    "location": "Bengaluru",
+    "title": "Platform / DevOps Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4504422743/"
+   },
+   {
+    "employer": "PhonePe",
+    "id": "4494826262",
+    "location": "Bengaluru",
+    "title": "Software Engineer (3 to 5 Years) - SRE Tools",
+    "url": "https://www.linkedin.com/jobs/view/4494826262/"
+   },
+   {
+    "employer": "Media.net",
+    "id": "4505154701",
+    "location": "Bengaluru",
+    "title": "Site Reliability Engineer - Security (NR-2026-0259)",
+    "url": "https://www.linkedin.com/jobs/view/4505154701/"
+   },
+   {
+    "employer": "Litmus7",
+    "id": "4505192563",
+    "location": "Bengaluru",
+    "title": "SRE Engineer Digital",
+    "url": "https://www.linkedin.com/jobs/view/4505192563/"
+   },
+   {
+    "employer": "Pythian",
+    "id": "4503186150",
+    "location": "India",
+    "title": "Site Reliability Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4503186150/"
    }
   ],
   "Mastercard": [],
@@ -775,12 +783,6 @@
     "location": "BENGALURU, KARNATAKA, India",
     "title": "Core Infrastructure Engineer 2",
     "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/349631"
-   },
-   {
-    "id": "354715",
-    "location": "BENGALURU, KARNATAKA, India, HYDERABAD, TELANGANA, India",
-    "title": "Core Infrastructure Engineer 2",
-    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354715"
    },
    {
     "id": "353999",
@@ -2046,6 +2048,7 @@
    "4494558767": "2026-12-03T07:00:43+00:00",
    "4494603834": "2026-11-26T13:52:57+00:00",
    "4494648995": "2026-11-27T08:16:03+00:00",
+   "4494826262": "2026-12-23T11:23:32+00:00",
    "4494859995": "2026-12-03T07:00:43+00:00",
    "4494878995": "2026-12-03T07:00:43+00:00",
    "4494900875": "2026-11-27T08:16:03+00:00",
@@ -2158,6 +2161,8 @@
    "4502929470": "2026-12-19T11:54:30+00:00",
    "4502966314": "2026-12-19T11:54:30+00:00",
    "4503059012": "2026-12-17T12:52:52+00:00",
+   "4503180866": "2026-12-23T11:23:32+00:00",
+   "4503186150": "2026-12-23T11:23:32+00:00",
    "4503383866": "2026-12-21T14:58:24+00:00",
    "4503389711": "2026-12-21T14:58:24+00:00",
    "4503475476": "2026-12-18T12:32:28+00:00",
@@ -2170,8 +2175,11 @@
    "4504310848": "2026-12-22T15:49:17+00:00",
    "4504365385": "2026-12-20T07:58:12+00:00",
    "4504369224": "2026-12-20T07:58:12+00:00",
+   "4504422743": "2026-12-23T11:23:32+00:00",
    "4504509973": "2026-12-21T05:24:15+00:00",
-   "4504838202": "2026-12-22T06:36:35+00:00"
+   "4504838202": "2026-12-22T06:36:35+00:00",
+   "4505154701": "2026-12-23T11:23:32+00:00",
+   "4505192563": "2026-12-23T11:23:32+00:00"
   },
   "Mastercard": {
    "/job/Pune-India/Platform-Engineer-II_R-288632": "2026-09-28T13:45:49+00:00",
