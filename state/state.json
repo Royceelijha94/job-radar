@@ -90,41 +90,6 @@
   "Kong": [],
   "LinkedIn alerts": [
    {
-    "employer": "Trovex.ai",
-    "id": "4496844061",
-    "location": "India",
-    "title": "DevOps Engineer – GCP & Cloud Infrastructure",
-    "url": "https://www.linkedin.com/jobs/view/4496844061/"
-   },
-   {
-    "employer": "Qualys",
-    "id": "4489732965",
-    "location": "Pune Division",
-    "title": "Site Reliability Engineer, Incident Management",
-    "url": "https://www.linkedin.com/jobs/view/4489732965/"
-   },
-   {
-    "employer": "CGI",
-    "id": "4499286390",
-    "location": "Bengaluru",
-    "title": "DevOps Engineer-Kubernetes (4-8 Years)",
-    "url": "https://www.linkedin.com/jobs/view/4499286390/"
-   },
-   {
-    "employer": "Rohde & Schwarz",
-    "id": "4497319489",
-    "location": "New Delhi",
-    "title": "DevOps Engineer (CI/CD)",
-    "url": "https://www.linkedin.com/jobs/view/4497319489/"
-   },
-   {
-    "employer": "EliteSquad.AI",
-    "id": "4497409763",
-    "location": "India",
-    "title": "DevOps Platform Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4497409763/"
-   },
-   {
     "employer": "Levi Strauss & Co.",
     "id": "4491186372",
     "location": "Bengaluru",
@@ -783,12 +748,6 @@
     "location": "BENGALURU, KARNATAKA, India",
     "title": "Core Infrastructure Engineer 2",
     "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/349631"
-   },
-   {
-    "id": "353999",
-    "location": "BENGALURU, KARNATAKA, India",
-    "title": "Core Infrastructure Engineer 2",
-    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353999"
    }
   ],
   "PagerDuty": [],
@@ -882,7 +841,7 @@
    "token": "atlan"
   },
   "Autodesk": {
-   "miss": "2026-12-20T19:58:30+00:00"
+   "miss": "2026-12-24T00:12:59+00:00"
   },
   "BharatPe": {
    "miss": "2026-12-21T14:58:24+00:00"
@@ -930,7 +889,7 @@
    "miss": "2026-12-21T14:58:24+00:00"
   },
   "CrowdStrike": {
-   "miss": "2026-12-20T19:58:30+00:00"
+   "miss": "2026-12-24T00:12:59+00:00"
   },
   "Darwinbox": {
    "miss": "2026-12-21T14:58:24+00:00"
@@ -1006,7 +965,7 @@
    "miss": "2026-12-21T14:58:24+00:00"
   },
   "Intel": {
-   "miss": "2026-12-20T19:58:30+00:00"
+   "miss": "2026-12-24T00:12:59+00:00"
   },
   "JFrog": {
    "ats": "greenhouse",
@@ -1035,10 +994,10 @@
    "miss": "2026-12-21T14:58:24+00:00"
   },
   "Mastercard": {
-   "miss": "2026-12-20T19:58:30+00:00"
+   "miss": "2026-12-24T00:12:59+00:00"
   },
   "Micron": {
-   "miss": "2026-12-20T19:58:30+00:00"
+   "miss": "2026-12-24T00:12:59+00:00"
   },
   "Mindtickle": {
    "ats": "lever",
@@ -1191,7 +1150,7 @@
    "miss": "2026-12-21T14:58:24+00:00"
   },
   "Workday": {
-   "miss": "2026-12-20T19:58:30+00:00"
+   "miss": "2026-12-24T00:12:59+00:00"
   },
   "Yellow.ai": {
    "miss": "2026-12-21T14:58:24+00:00"
