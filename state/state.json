@@ -711,6 +711,62 @@
     "location": "India",
     "title": "Site Reliability Engineer",
     "url": "https://www.linkedin.com/jobs/view/4503186150/"
+   },
+   {
+    "employer": "Kaplan",
+    "id": "4505907098",
+    "location": "Bengaluru",
+    "title": "Site Reliability Engineer II (Hybrid)",
+    "url": "https://www.linkedin.com/jobs/view/4505907098/"
+   },
+   {
+    "employer": "Mphasis",
+    "id": "4505938079",
+    "location": "Bengaluru",
+    "title": "SRE Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4505938079/"
+   },
+   {
+    "employer": "Intel",
+    "id": "4504655953",
+    "location": "Bengaluru",
+    "title": "Infrastructure Devops Platform Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4504655953/"
+   },
+   {
+    "employer": "Southwest Airlines India Global Innovation Center",
+    "id": "4504689890",
+    "location": "Greater Hyderabad Area",
+    "title": "Cloud Devops Engineer - ECC Technology",
+    "url": "https://www.linkedin.com/jobs/view/4504689890/"
+   },
+   {
+    "employer": "UST",
+    "id": "4503597548",
+    "location": "Bengaluru",
+    "title": "Site Reliability Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4503597548/"
+   },
+   {
+    "employer": "Cisco",
+    "id": "4505938184",
+    "location": "Greater Hyderabad Area",
+    "title": "Site Reliability Engineer – Observability, AWS/GCP, Kubernetes, Python/Golang from 5+ Years",
+    "url": "https://www.linkedin.com/jobs/view/4505938184/"
+   },
+   {
+    "employer": "Momentum Financial Services Group",
+    "id": "4503864440",
+    "location": "Hyderabad",
+    "title": "Site Reliability Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4503864440/"
+   },
+   {
+    "employer": "Texas Instruments India",
+    "id": "4448528649",
+    "location": "Bengaluru",
+    "title": "Public Cloud Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4448528649/"
    }
   ],
   "Mastercard": [],
@@ -1399,6 +1455,7 @@
    "4444603112": "2026-09-29T08:23:22+00:00",
    "4446571852": "2026-10-24T10:51:04+00:00",
    "4448323636": "2026-09-26T11:17:47+00:00",
+   "4448528649": "2026-12-24T08:44:35+00:00",
    "4448609097": "2026-09-25T13:41:28+00:00",
    "4449206760": "2026-09-23T21:09:51+00:00",
    "4451062427": "2026-09-23T21:09:51+00:00",
@@ -2125,7 +2182,9 @@
    "4503383866": "2026-12-21T14:58:24+00:00",
    "4503389711": "2026-12-21T14:58:24+00:00",
    "4503475476": "2026-12-18T12:32:28+00:00",
+   "4503597548": "2026-12-24T08:44:35+00:00",
    "4503638955": "2026-12-22T15:49:17+00:00",
+   "4503864440": "2026-12-24T08:44:35+00:00",
    "4503937574": "2026-12-19T11:54:30+00:00",
    "4503977066": "2026-12-19T04:59:08+00:00",
    "4504100348": "2026-12-19T11:54:30+00:00",
@@ -2136,9 +2195,14 @@
    "4504369224": "2026-12-20T07:58:12+00:00",
    "4504422743": "2026-12-23T11:23:32+00:00",
    "4504509973": "2026-12-21T05:24:15+00:00",
+   "4504655953": "2026-12-24T08:44:35+00:00",
+   "4504689890": "2026-12-24T08:44:35+00:00",
    "4504838202": "2026-12-22T06:36:35+00:00",
    "4505154701": "2026-12-23T11:23:32+00:00",
-   "4505192563": "2026-12-23T11:23:32+00:00"
+   "4505192563": "2026-12-23T11:23:32+00:00",
+   "4505907098": "2026-12-24T08:44:35+00:00",
+   "4505938079": "2026-12-24T08:44:35+00:00",
+   "4505938184": "2026-12-24T08:44:35+00:00"
   },
   "Mastercard": {
    "/job/Pune-India/Platform-Engineer-II_R-288632": "2026-09-28T13:45:49+00:00",
