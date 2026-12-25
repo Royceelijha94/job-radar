@@ -767,6 +767,41 @@
     "location": "Bengaluru",
     "title": "Cloud Engineer",
     "url": "https://www.linkedin.com/jobs/view/4498156057/"
+   },
+   {
+    "employer": "Infosys",
+    "id": "4489059949",
+    "location": "Hyderabad",
+    "title": "Site Reliability Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4489059949/"
+   },
+   {
+    "employer": "Infosys",
+    "id": "4489069718",
+    "location": "Hyderabad",
+    "title": "Site Reliability Engineer (SRE)",
+    "url": "https://www.linkedin.com/jobs/view/4489069718/"
+   },
+   {
+    "employer": "Wise Equation Solutions Inc.",
+    "id": "4504982330",
+    "location": "India",
+    "title": "Cloud Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4504982330/"
+   },
+   {
+    "employer": "Accenture in India",
+    "id": "4506328007",
+    "location": "Bengaluru",
+    "title": "Technology Platform Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4506328007/"
+   },
+   {
+    "employer": "CleanStart",
+    "id": "4506158978",
+    "location": "Bengaluru",
+    "title": "DevOps Engineer (Customer Experience)",
+    "url": "https://www.linkedin.com/jobs/view/4506158978/"
    }
   ],
   "Mastercard": [],
@@ -1953,6 +1988,8 @@
    "4488766263": "2026-11-09T18:42:14+00:00",
    "4488799802": "2026-11-10T12:32:05+00:00",
    "4488935497": "2026-12-06T13:18:35+00:00",
+   "4489059949": "2026-12-25T19:46:02+00:00",
+   "4489069718": "2026-12-25T19:46:02+00:00",
    "4489071052": "2026-11-13T09:26:41+00:00",
    "4489239849": "2026-11-14T14:59:00+00:00",
    "4489239850": "2026-11-14T06:10:05+00:00",
@@ -2203,12 +2240,15 @@
    "4504689890": "2026-12-24T08:44:35+00:00",
    "4504838202": "2026-12-22T06:36:35+00:00",
    "4504962897": "2026-12-25T13:35:18+00:00",
+   "4504982330": "2026-12-25T19:46:02+00:00",
    "4505154701": "2026-12-23T11:23:32+00:00",
    "4505192563": "2026-12-23T11:23:32+00:00",
    "4505907098": "2026-12-24T08:44:35+00:00",
    "4505938079": "2026-12-24T08:44:35+00:00",
    "4505938184": "2026-12-24T08:44:35+00:00",
-   "4506130321": "2026-12-25T05:49:35+00:00"
+   "4506130321": "2026-12-25T05:49:35+00:00",
+   "4506158978": "2026-12-25T19:46:02+00:00",
+   "4506328007": "2026-12-25T19:46:02+00:00"
   },
   "Mastercard": {
    "/job/Pune-India/Platform-Engineer-II_R-288632": "2026-09-28T13:45:49+00:00",
