@@ -90,20 +90,6 @@
   "Kong": [],
   "LinkedIn alerts": [
    {
-    "employer": "EY",
-    "id": "4498380537",
-    "location": "Bengaluru",
-    "title": "Monitoring- Response and AIOps Observability Specialist",
-    "url": "https://www.linkedin.com/jobs/view/4498380537/"
-   },
-   {
-    "employer": "Thinkgrid Labs",
-    "id": "4499347222",
-    "location": "India",
-    "title": "Cloud DevOps Engineer (US Healthcare - Remote from India)",
-    "url": "https://www.linkedin.com/jobs/view/4499347222/"
-   },
-   {
     "employer": "Sii Poland",
     "id": "4497989545",
     "location": "India",
@@ -739,6 +725,13 @@
     "location": "Bengaluru",
     "title": "Public Cloud Engineer",
     "url": "https://www.linkedin.com/jobs/view/4448528649/"
+   },
+   {
+    "employer": "Flexiple",
+    "id": "4506130321",
+    "location": "India",
+    "title": "DevOps Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4506130321/"
    }
   ],
   "Mastercard": [],
@@ -2174,7 +2167,8 @@
    "4505192563": "2026-12-23T11:23:32+00:00",
    "4505907098": "2026-12-24T08:44:35+00:00",
    "4505938079": "2026-12-24T08:44:35+00:00",
-   "4505938184": "2026-12-24T08:44:35+00:00"
+   "4505938184": "2026-12-24T08:44:35+00:00",
+   "4506130321": "2026-12-25T05:49:35+00:00"
   },
   "Mastercard": {
    "/job/Pune-India/Platform-Engineer-II_R-288632": "2026-09-28T13:45:49+00:00",
