@@ -90,34 +90,6 @@
   "Kong": [],
   "LinkedIn alerts": [
    {
-    "employer": "Proofpoint",
-    "id": "4440586477",
-    "location": "Bengaluru",
-    "title": "SRE Engineer II",
-    "url": "https://www.linkedin.com/jobs/view/4440586477/"
-   },
-   {
-    "employer": "Retail Insights",
-    "id": "4500900935",
-    "location": "Bengaluru",
-    "title": "DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4500900935/"
-   },
-   {
-    "employer": "Neev",
-    "id": "4500571589",
-    "location": "Bengaluru",
-    "title": "Cloud Platform Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4500571589/"
-   },
-   {
-    "employer": "Capco",
-    "id": "4492931026",
-    "location": "Bengaluru",
-    "title": "DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4492931026/"
-   },
-   {
     "employer": "Tolication",
     "id": "4500942049",
     "location": "India",
@@ -788,6 +760,13 @@
     "location": "Mumbai Metropolitan Region",
     "title": "Devops Engineer I",
     "url": "https://www.linkedin.com/jobs/view/4464205190/"
+   },
+   {
+    "employer": "Scoutit",
+    "id": "4505518705",
+    "location": "Bengaluru",
+    "title": "DevOps Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4505518705/"
    }
   ],
   "Mastercard": [],
@@ -2242,6 +2221,7 @@
    "4505236432": "2026-12-26T12:52:20+00:00",
    "4505287611": "2026-12-27T05:33:00+00:00",
    "4505289235": "2026-12-27T05:33:00+00:00",
+   "4505518705": "2026-12-28T18:55:40+00:00",
    "4505907098": "2026-12-24T08:44:35+00:00",
    "4505938079": "2026-12-24T08:44:35+00:00",
    "4505938184": "2026-12-24T08:44:35+00:00",
