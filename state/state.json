@@ -90,41 +90,6 @@
   "Kong": [],
   "LinkedIn alerts": [
    {
-    "employer": "Tolication",
-    "id": "4500942049",
-    "location": "India",
-    "title": "Cloud Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4500942049/"
-   },
-   {
-    "employer": "Teradata",
-    "id": "4493504576",
-    "location": "Hyderabad",
-    "title": "Cloud Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4493504576/"
-   },
-   {
-    "employer": "Capco",
-    "id": "4493621070",
-    "location": "Bengaluru",
-    "title": "Platform & DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4493621070/"
-   },
-   {
-    "employer": "Persistent Systems",
-    "id": "4499958722",
-    "location": "Pune City",
-    "title": "DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4499958722/"
-   },
-   {
-    "employer": "Erekrut... Recruitment Made Easy",
-    "id": "4500911902",
-    "location": "Gurugram",
-    "title": "DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4500911902/"
-   },
-   {
     "employer": "American Express",
     "id": "4501225607",
     "location": "Bengaluru",
@@ -767,6 +732,34 @@
     "location": "Bengaluru",
     "title": "DevOps Engineer",
     "url": "https://www.linkedin.com/jobs/view/4505518705/"
+   },
+   {
+    "employer": "Citi",
+    "id": "4505824385",
+    "location": "Chennai",
+    "title": "Apigee API Platform Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4505824385/"
+   },
+   {
+    "employer": "Inviso",
+    "id": "4505039334",
+    "location": "India",
+    "title": "Cloud Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4505039334/"
+   },
+   {
+    "employer": "Aventra.AI",
+    "id": "4506666939",
+    "location": "India",
+    "title": "AWS Devops Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4506666939/"
+   },
+   {
+    "employer": "Jupiter",
+    "id": "4504791338",
+    "location": "Bengaluru",
+    "title": "Devops Engineer - SDE 2",
+    "url": "https://www.linkedin.com/jobs/view/4504791338/"
    }
   ],
   "Mastercard": [],
@@ -2212,22 +2205,26 @@
    "4504509973": "2026-12-21T05:24:15+00:00",
    "4504655953": "2026-12-24T08:44:35+00:00",
    "4504689890": "2026-12-24T08:44:35+00:00",
+   "4504791338": "2026-12-29T12:22:30+00:00",
    "4504838202": "2026-12-22T06:36:35+00:00",
    "4504960724": "2026-12-28T06:08:02+00:00",
    "4504962897": "2026-12-25T13:35:18+00:00",
    "4504982330": "2026-12-25T19:46:02+00:00",
+   "4505039334": "2026-12-29T12:22:30+00:00",
    "4505154701": "2026-12-23T11:23:32+00:00",
    "4505192563": "2026-12-23T11:23:32+00:00",
    "4505236432": "2026-12-26T12:52:20+00:00",
    "4505287611": "2026-12-27T05:33:00+00:00",
    "4505289235": "2026-12-27T05:33:00+00:00",
    "4505518705": "2026-12-28T18:55:40+00:00",
+   "4505824385": "2026-12-29T12:22:30+00:00",
    "4505907098": "2026-12-24T08:44:35+00:00",
    "4505938079": "2026-12-24T08:44:35+00:00",
    "4505938184": "2026-12-24T08:44:35+00:00",
    "4506130321": "2026-12-25T05:49:35+00:00",
    "4506158978": "2026-12-25T19:46:02+00:00",
-   "4506328007": "2026-12-25T19:46:02+00:00"
+   "4506328007": "2026-12-25T19:46:02+00:00",
+   "4506666939": "2026-12-29T12:22:30+00:00"
   },
   "Mastercard": {
    "/job/Pune-India/Platform-Engineer-II_R-288632": "2026-09-28T13:45:49+00:00",
