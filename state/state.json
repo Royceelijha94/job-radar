@@ -90,41 +90,6 @@
   "Kong": [],
   "LinkedIn alerts": [
    {
-    "employer": "American Express",
-    "id": "4501225607",
-    "location": "Bengaluru",
-    "title": "Infrastructure Engineer III",
-    "url": "https://www.linkedin.com/jobs/view/4501225607/"
-   },
-   {
-    "employer": "Indiacharts",
-    "id": "4501461289",
-    "location": "Bengaluru",
-    "title": "DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4501461289/"
-   },
-   {
-    "employer": "eBay",
-    "id": "4500354162",
-    "location": "Bengaluru",
-    "title": "Site Reliability Engineer 3",
-    "url": "https://www.linkedin.com/jobs/view/4500354162/"
-   },
-   {
-    "employer": "eBay",
-    "id": "4500351228",
-    "location": "Bengaluru",
-    "title": "Software Engineer - Cloud SRE",
-    "url": "https://www.linkedin.com/jobs/view/4500351228/"
-   },
-   {
-    "employer": "Klique",
-    "id": "4502226500",
-    "location": "India",
-    "title": "DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4502226500/"
-   },
-   {
     "employer": "Barclays",
     "id": "4499172692",
     "location": "Pune Division",
@@ -760,6 +725,55 @@
     "location": "Bengaluru",
     "title": "Devops Engineer - SDE 2",
     "url": "https://www.linkedin.com/jobs/view/4504791338/"
+   },
+   {
+    "employer": "PhonePe",
+    "id": "4496882330",
+    "location": "Bengaluru",
+    "title": "Site Reliability Engineer - 4 to 8 years",
+    "url": "https://www.linkedin.com/jobs/view/4496882330/"
+   },
+   {
+    "employer": "Qualys",
+    "id": "4489745484",
+    "location": "Pune Division",
+    "title": "Site Reliability Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4489745484/"
+   },
+   {
+    "employer": "BundleBox",
+    "id": "4502949165",
+    "location": "Bengaluru",
+    "title": "DevOps Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4502949165/"
+   },
+   {
+    "employer": "Accion Labs",
+    "id": "4505879002",
+    "location": "Bengaluru",
+    "title": "DevOps Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4505879002/"
+   },
+   {
+    "employer": "IBM",
+    "id": "4489750083",
+    "location": "Bengaluru",
+    "title": "Infrastructure Specialist-DevOps",
+    "url": "https://www.linkedin.com/jobs/view/4489750083/"
+   },
+   {
+    "employer": "Experity",
+    "id": "4507313802",
+    "location": "Greater Bengaluru Area",
+    "title": "Observability Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4507313802/"
+   },
+   {
+    "employer": "PhonePe",
+    "id": "4497415058",
+    "location": "Bengaluru",
+    "title": "Site Reliability Engineer - Big Data (1 to 3 Years)",
+    "url": "https://www.linkedin.com/jobs/view/4497415058/"
    }
   ],
   "Mastercard": [],
@@ -890,7 +904,7 @@
    "token": "atlan"
   },
   "Autodesk": {
-   "miss": "2026-12-27T05:33:00+00:00"
+   "miss": "2026-12-30T11:46:57+00:00"
   },
   "BharatPe": {
    "miss": "2026-12-27T18:50:26+00:00"
@@ -938,7 +952,7 @@
    "miss": "2026-12-27T18:50:26+00:00"
   },
   "CrowdStrike": {
-   "miss": "2026-12-27T05:33:00+00:00"
+   "miss": "2026-12-30T11:46:57+00:00"
   },
   "Darwinbox": {
    "miss": "2026-12-27T18:50:26+00:00"
@@ -1014,7 +1028,7 @@
    "miss": "2026-12-27T18:50:26+00:00"
   },
   "Intel": {
-   "miss": "2026-12-27T05:33:00+00:00"
+   "miss": "2026-12-30T11:46:57+00:00"
   },
   "JFrog": {
    "ats": "greenhouse",
@@ -1043,10 +1057,10 @@
    "miss": "2026-12-27T18:50:26+00:00"
   },
   "Mastercard": {
-   "miss": "2026-12-27T05:33:00+00:00"
+   "miss": "2026-12-30T11:46:57+00:00"
   },
   "Micron": {
-   "miss": "2026-12-27T05:33:00+00:00"
+   "miss": "2026-12-30T11:46:57+00:00"
   },
   "Mindtickle": {
    "ats": "lever",
@@ -1199,7 +1213,7 @@
    "miss": "2026-12-27T18:50:26+00:00"
   },
   "Workday": {
-   "miss": "2026-12-27T05:33:00+00:00"
+   "miss": "2026-12-30T11:46:57+00:00"
   },
   "Yellow.ai": {
    "miss": "2026-12-27T18:50:26+00:00"
@@ -1965,6 +1979,8 @@
    "4489619966": "2026-11-12T09:43:57+00:00",
    "4489721367": "2026-11-17T13:13:47+00:00",
    "4489732965": "2026-12-09T20:42:43+00:00",
+   "4489745484": "2026-12-30T11:46:57+00:00",
+   "4489750083": "2026-12-30T11:46:57+00:00",
    "4489789672": "2026-11-18T17:11:50+00:00",
    "4489790952": "2026-11-18T07:16:07+00:00",
    "4489792845": "2026-11-18T07:16:07+00:00",
@@ -2102,12 +2118,14 @@
    "4496772717": "2026-12-03T07:00:43+00:00",
    "4496782263": "2026-12-03T07:00:43+00:00",
    "4496844061": "2026-12-09T20:42:43+00:00",
+   "4496882330": "2026-12-30T11:46:57+00:00",
    "4497150188": "2026-12-05T20:21:55+00:00",
    "4497179838": "2026-12-05T20:21:55+00:00",
    "4497304341": "2026-12-05T20:21:55+00:00",
    "4497319489": "2026-12-09T20:42:43+00:00",
    "4497409763": "2026-12-09T20:42:43+00:00",
    "4497414292": "2026-12-09T04:44:20+00:00",
+   "4497415058": "2026-12-30T11:46:57+00:00",
    "4497425104": "2026-12-09T04:44:20+00:00",
    "4497504683": "2026-12-05T20:21:55+00:00",
    "4497547440": "2026-12-06T13:18:35+00:00",
@@ -2178,6 +2196,7 @@
    "4502854167": "2026-12-22T06:36:35+00:00",
    "4502898721": "2026-12-22T15:49:17+00:00",
    "4502929470": "2026-12-19T11:54:30+00:00",
+   "4502949165": "2026-12-30T11:46:57+00:00",
    "4502966314": "2026-12-19T11:54:30+00:00",
    "4503059012": "2026-12-17T12:52:52+00:00",
    "4503159279": "2026-12-26T05:42:41+00:00",
@@ -2218,13 +2237,15 @@
    "4505289235": "2026-12-27T05:33:00+00:00",
    "4505518705": "2026-12-28T18:55:40+00:00",
    "4505824385": "2026-12-29T12:22:30+00:00",
+   "4505879002": "2026-12-30T11:46:57+00:00",
    "4505907098": "2026-12-24T08:44:35+00:00",
    "4505938079": "2026-12-24T08:44:35+00:00",
    "4505938184": "2026-12-24T08:44:35+00:00",
    "4506130321": "2026-12-25T05:49:35+00:00",
    "4506158978": "2026-12-25T19:46:02+00:00",
    "4506328007": "2026-12-25T19:46:02+00:00",
-   "4506666939": "2026-12-29T12:22:30+00:00"
+   "4506666939": "2026-12-29T12:22:30+00:00",
+   "4507313802": "2026-12-30T11:46:57+00:00"
   },
   "Mastercard": {
    "/job/Pune-India/Platform-Engineer-II_R-288632": "2026-09-28T13:45:49+00:00",
