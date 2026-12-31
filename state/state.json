@@ -90,83 +90,6 @@
   "Kong": [],
   "LinkedIn alerts": [
    {
-    "employer": "Adecco",
-    "id": "4503059012",
-    "location": "Bengaluru",
-    "title": "DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4503059012/"
-   },
-   {
-    "employer": "HP",
-    "id": "4502642858",
-    "location": "Bengaluru",
-    "title": "Cloud Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4502642858/"
-   },
-   {
-    "employer": "Tredence Inc.",
-    "id": "4502692424",
-    "location": "Bengaluru",
-    "title": "DevOps/ Cloud Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4502692424/"
-   },
-   {
-    "employer": "IBM",
-    "id": "4500708481",
-    "location": "Bengaluru",
-    "title": "DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4500708481/"
-   },
-   {
-    "employer": "Mactores",
-    "id": "4501152186",
-    "location": "Bengaluru",
-    "title": "DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4501152186/"
-   },
-   {
-    "employer": "Lean IT Inc.",
-    "id": "4501139827",
-    "location": "India",
-    "title": "Kubernetes Devops Engineer (3+ years experience)",
-    "url": "https://www.linkedin.com/jobs/view/4501139827/"
-   },
-   {
-    "employer": "Barclays",
-    "id": "4500748395",
-    "location": "Chennai",
-    "title": "DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4500748395/"
-   },
-   {
-    "employer": "Barclays",
-    "id": "4500749400",
-    "location": "Chennai",
-    "title": "DevOps Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4500749400/"
-   },
-   {
-    "employer": "JPMorganChase",
-    "id": "4502716448",
-    "location": "Hyderabad",
-    "title": "Infrastructure Engineer III- Storage & Automation",
-    "url": "https://www.linkedin.com/jobs/view/4502716448/"
-   },
-   {
-    "employer": "Sonata Software",
-    "id": "4501897167",
-    "location": "India",
-    "title": "SRE OPS",
-    "url": "https://www.linkedin.com/jobs/view/4501897167/"
-   },
-   {
-    "employer": "TTEC Digital",
-    "id": "4478377601",
-    "location": "Hyderabad",
-    "title": "Site Reliability Engineer (SRE)",
-    "url": "https://www.linkedin.com/jobs/view/4478377601/"
-   },
-   {
     "employer": "Miratech",
     "id": "4502006343",
     "location": "Bengaluru",
@@ -825,7 +748,14 @@
    }
   ],
   "Red Hat": [],
-  "Redis": [],
+  "Redis": [
+   {
+    "id": "ff937e95-aa8e-4f41-a8a1-11da9de029c8",
+    "location": "India",
+    "title": "Site Reliability Engineer",
+    "url": "https://jobs.ashbyhq.com/Redis/ff937e95-aa8e-4f41-a8a1-11da9de029c8"
+   }
+  ],
   "Rubrik": [],
   "Salesforce": [],
   "Samsara": [],
