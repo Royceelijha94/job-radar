@@ -90,20 +90,6 @@
   "Kong": [],
   "LinkedIn alerts": [
    {
-    "employer": "Cisco",
-    "id": "4501755487",
-    "location": "Bengaluru",
-    "title": "Cloud Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4501755487/"
-   },
-   {
-    "employer": "Cisco",
-    "id": "4502711907",
-    "location": "Greater Hyderabad Area",
-    "title": "Cloud Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4502711907/"
-   },
-   {
     "employer": "Adecco",
     "id": "4503059012",
     "location": "Bengaluru",
@@ -760,6 +746,34 @@
     "location": "Bengaluru",
     "title": "Site Reliability Engineer - Big Data (1 to 3 Years)",
     "url": "https://www.linkedin.com/jobs/view/4497415058/"
+   },
+   {
+    "employer": "BNP Paribas",
+    "id": "4489780921",
+    "location": "Bengaluru",
+    "title": "SRE Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4489780921/"
+   },
+   {
+    "employer": "Tecsys Inc.",
+    "id": "4506523383",
+    "location": "Bengaluru",
+    "title": "Site Reliability Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4506523383/"
+   },
+   {
+    "employer": "Antal International",
+    "id": "4506510561",
+    "location": "Bengaluru",
+    "title": "DevOps Engineer (AWS)",
+    "url": "https://www.linkedin.com/jobs/view/4506510561/"
+   },
+   {
+    "employer": "HYrEzy Tech Solutions",
+    "id": "4506527723",
+    "location": "Bengaluru",
+    "title": "DevOps Engineer - AWS and Site Reliability",
+    "url": "https://www.linkedin.com/jobs/view/4506527723/"
    }
   ],
   "Mastercard": [],
@@ -1967,6 +1981,7 @@
    "4489732965": "2026-12-09T20:42:43+00:00",
    "4489745484": "2026-12-30T11:46:57+00:00",
    "4489750083": "2026-12-30T11:46:57+00:00",
+   "4489780921": "2026-12-31T09:18:53+00:00",
    "4489789672": "2026-11-18T17:11:50+00:00",
    "4489790952": "2026-11-18T07:16:07+00:00",
    "4489792845": "2026-11-18T07:16:07+00:00",
@@ -2230,6 +2245,9 @@
    "4506130321": "2026-12-25T05:49:35+00:00",
    "4506158978": "2026-12-25T19:46:02+00:00",
    "4506328007": "2026-12-25T19:46:02+00:00",
+   "4506510561": "2026-12-31T09:18:53+00:00",
+   "4506523383": "2026-12-31T09:18:53+00:00",
+   "4506527723": "2026-12-31T09:18:53+00:00",
    "4506666939": "2026-12-29T12:22:30+00:00",
    "4507313802": "2026-12-30T11:46:57+00:00"
   },
