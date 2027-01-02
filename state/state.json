@@ -90,34 +90,6 @@
   "Kong": [],
   "LinkedIn alerts": [
    {
-    "employer": "PhonePe",
-    "id": "4502089887",
-    "location": "Bengaluru",
-    "title": "Site Reliability Engineer (1-4years)",
-    "url": "https://www.linkedin.com/jobs/view/4502089887/"
-   },
-   {
-    "employer": "GlobalLogic",
-    "id": "4486774654",
-    "location": "Bengaluru",
-    "title": "Site Reliability Engineer (SRE) IRC305372",
-    "url": "https://www.linkedin.com/jobs/view/4486774654/"
-   },
-   {
-    "employer": "Angel One",
-    "id": "4502504295",
-    "location": "Bengaluru",
-    "title": "Site Reliability Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4502504295/"
-   },
-   {
-    "employer": "Akamai Technologies",
-    "id": "4503977066",
-    "location": "Bengaluru",
-    "title": "Site Reliability Engineer II",
-    "url": "https://www.linkedin.com/jobs/view/4503977066/"
-   },
-   {
     "employer": "Cyient",
     "id": "4493865600",
     "location": "Bengaluru",
@@ -662,6 +634,13 @@
     "location": "Pune Division",
     "title": "SRE II – (Enterprise Technical Support Linux Virtualizations | Network) 4-12yrs Pune",
     "url": "https://www.linkedin.com/jobs/view/4489537710/"
+   },
+   {
+    "employer": "Ascendion",
+    "id": "4505868550",
+    "location": "Chennai",
+    "title": "Site Reliability Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4505868550/"
    }
   ],
   "Mastercard": [],
@@ -2134,6 +2113,7 @@
    "4505289235": "2026-12-27T05:33:00+00:00",
    "4505518705": "2026-12-28T18:55:40+00:00",
    "4505824385": "2026-12-29T12:22:30+00:00",
+   "4505868550": "2027-01-02T05:56:33+00:00",
    "4505879002": "2026-12-30T11:46:57+00:00",
    "4505907098": "2026-12-24T08:44:35+00:00",
    "4505938079": "2026-12-24T08:44:35+00:00",
